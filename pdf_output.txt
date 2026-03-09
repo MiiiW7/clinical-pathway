@@ -1,0 +1,2544 @@
+1. Kelompok Umum 
+1.1 TB Paru (4A) 
+1.1.1 Pemeriksaan Penunjang  
+ Darah: limfosit↑/monosit↑, LED↑, Hb↓  
+ Pemeriksaan Bakteri Tahan Asam (BTA) dewasa, Tuberkulin 
+pada anak 
+ Radiologi dengan foto toraks PA-Lateral/ top lordotik. 
+1.1.2 Kriteria Rujukan TB Dewasa  
+ Pasien dengan sputum BTA ( -), klinis (+) tapi tidak menunjukkan 
+perbaikan setelah pengobatan  
+ Pasien dengan sputum BTA (-), klinis (-/ meragukan) 
+ Pasien dengan sputum BTA tetap (+) setelah jangka waktu 
+tertentu 
+ Suspect TB MDR rujuk ke bagian khusus TB MDR 
+ TB dengan komorbid 
+1.1.3 Kriteria Rujukan TB Anak   
+    
+ Tidak ada perbaikan klinis dalam 2 bulan pengobatan. 
+ Terjadi efek samping obat yang berat. 
+ Putus obat yaitu bila berhenti menjalani pengobatan selama>2 
+minggu. 
+1.2 Morbili (4A) 
+ICD-10 : B05.9 Measles  without  complication (Measles  NOS). 
+1.2.1 Pemeriksaan Fisik dan Penunjang Sederhana (Objective)  
+ Demam, konjungtivitis, limfadenopati general. 
+ koplik spot di orofaring 
+ Gejala eksantem berupa lesi makula dan papula eritem  
+ Eksantem hilang dalam 4 - 6 hari. 
+1.2.2 Kriteria Rujukan 
+ Perawatan di RS untuk campak dengan komplikasi 
+(superinfeksi bakteri, pneumonia, dehidrasi, croup, ensefalitis). 
+1.3 Varisela (4A) 
+ICD-10 : B01.9 Varicella  without  complication  (Varicella  NOS) 
+Erupsi kulit berupa papul eritematosa yang berubah menjadi vesikel tetesan 
+embun (tear drops ). 
+1.3.1 Pemeriksaan Penunjang 
+pemeriksaan mikroskopis -> sel Tzanck yaitu sel datia berinti banyak.  
+1.3.2 Kriteria Rujukan 
+ Terdapat gangguan imunitas  
+
+ komplikasi yang berat seperti pneumonia, ensefalitis, dan hepatitis 
+1.4 Malaria (4A) 
+                            ICD-10: B54 Unspecified malaria 
+1.4.1 Pemeriksaan Penunjang 
+ Pemeriksaan hapusan darah tebal dan tipis ditemukan parasit 
+Plasmodium. 
+ Rapid Diagnostic  Test untuk malaria (RDT). 
+1.4.2 Kriteria Rujukan 
+ Malaria dengan komplikasi 
+ Malaria berat, namun pasien harus terlebih dahulu diberi dosis 
+awal Artemisinin atau  Artesunat dengan dosis awal 3,2mg /kg 
+BB IM/IV 
+1.5 Leptospirosis (4A) 
+ICD-10 : A27.9 Leptospirosis, unspecified  
+1.5.1 Pemeriksaan penunjang 
+ 
+ Darah rutin: jumlah leukosit antara 3000 -26000/μL, dengan 
+pergeseran ke kiri, trombositopenia yang ringan terjadi pada 50%  
+pasien dan dihubungkan dengan gagal ginjal. 
+ Urin rutin: sedimen urin (leukosit, eritrosit, dan hyalin atau 
+granular) dan proteinuria ringan, jumlah sedimen eritrosit 
+meningkat. 
+1.5.2 Kriteria Rujukan 
+Pasien segera dirujuk ke pelayanan sekunder (spesialis penyakit dalam) 
+yang memiliki fasilitas hemodialisa setelah penegakan diagnosis dan terapi 
+awal. 
+ 
+1.6 Filariasis (4A) 
+ICD : B74 Filariasis 
+1.6.1 Pemeriksaan Penunjang  
+ pengambilan darah tebal atau tipis pada waktu malam hari antara jam 10 
+malam sampai jam 2 pagi  
+ Pemeriksaan darah tepi (pukul 20:00) terdapat leukositosis dengan 
+eosinofilia sampai 10-30%  
+ Bila sangat diperlukan dapat dilakukan Diethylcarbamazine 
+provocative test . 
+1.6.2 Kriteria Rujukan 
+ Pasien dirujuk bila dibutuhkan pengobatan operatif atau bila gejala tidak 
+membaik dengan pengobatan konservatif  
+1.7  Infeksi Pada Umbilikus (4A) 
+ICD-10:P38  Omphalitis  of newborn  with or without  mild haemorrhage  
+Adanya tanda  infeksi disekitar umblikus seperti bengkak, kemerahan dan 
+
+kekakuan. Kadang ada lesi berbentuk impetigo bullosa.  
+ 
+1.7.1 Kriteria Rujukan 
+ Anak mulai tampak tanda dehidrasi 
+ Terdapat tanda komplikasi sepsis 
+1.8 Kandidiasis Mulut (4A) 
+ICD-10 : B37.9 Candidiasis unspecified  
+1.8.1 Pemeriksaan Penunjang 
+ Pewarnaan Gram 
+1.8.2 Kriteria Rujukan 
+ Kandidiasis merupakan akibat dari penyakit lainnya, seperti 
+HIV. 
+1.9 Lepra (4A) 
+ ICD-10 : A30 Leprosy [Hansen disease] 
+1.9.1 Pemeriksaan Penunjang  
+Pemeriksaan m ikroskopis kuman BTA pada sediaan kerokan  jaringan kulit 
+1.9.2 Kriteria Rujukan 
+ Terdapat efek samping obat yang serius. 
+ Reaksi kusta dengan kondisi: 
+1) ENL melepuh, pecah (ulserasi), suhu tubuh tinggi, neuritis. 
+2) Reaksi tipe 1 disertai dengan bercak ulserasi atau neuritis. 
+3) Reaksi yang disertai komplikasi penyakit lain yang berat, 
+misalnya hepatitis, DM, hipertensi, dan tukak lambung  
+berat. 
+1.10 Keracunan Makanan (4A) 
+ICD-10 : T.62.2 Other Ingested (parts of plant(s)) 
+1.10.1 Pemeriksaan Penunjang 
+ Pemeriksaan mikroskopis dari feses untuk telur cacing dan 
+parasit. 
+ Pewarnaan Gram, Koch dan metilen biru Loeffler untuk membantu 
+membedakan penyakit invasifdari penyakitnon -invasif 
+1.10.2 Kriteria Rujukan 
+ Gejala keracunan tidak berhenti setelah 3 hari ditangani 
+dengan adekuat. 
+ Pasien mengalami perburukan 
+1.11 Alergi Makanan (4A) 
+ICD 10 : L27.2 Dermatitis due to ingested food  
+1.11.1 Kriteria Rujukan  
+ Pemeriksaan uji kulit, uji provokasi dan eliminasi 
+makanan terjadi reaksi anafilaksis.  
+
+1.12 Syok (3B) 
+ICD-10 : R57.9 Shock,  unspecified]  
+Klasifikasi syok : hipovolemik, obstruktif, kardiogenik, distributif, neurogenik 
+ 
+1.12.1 Pemeriksaan Penunjang  
+ Pulse oxymetri  
+ EKG 
+1.12.2 Kriteria Rujukan 
+ Setelah kegawatan pasien ditangani, pasien dirujuk ke pelayanan 
+kesehatan sekunder 
+1.13 Reaksi Anafilaktik (4A) 
+ICD-10 : T78.2 Anaphylactic shock, unspecified  
+1.13.1 Kriteria Rujukan  
+Kegawatan pasien ditangani, apabila dengan penanganan yang 
+dilakukan tidak terdapat perbaikan, pasien dirujuk ke layanan 
+sekunder. 
+1.14 Demam Dengue dan Demam Berdarah Dengue (4A)  
+  ICD 10 : A90 Dengue fever, A91 Dengue hemorrhagic fever  
+ 
+ 1.14.1 Pemeriksaan Penunjang 
+ Darah perifer lengkap, yang menunjukkan: 
+- Trombositopenia (≤ 100.000/µL). 
+- Kebocoran plasma yang ditandai dengan  
+ peningkatan hematokrit (Ht) ≥ 20% dari nilai standar data 
+populasi menurut umur 
+ Ditemukan adanya efusi pleura, asites 
+ Hipoalbuminemia, hipoproteinemia 
+- Leukopenia < 4000/µL. 
+ 
+ Serologi Dengue, yaitu IgM dan IgG anti -Dengue, yang titernya dapat 
+terdeteksi setelah hari ke -5 demam 
+ 
+1.14.2 Kriteria Rujukan  
+ 
+ DBD dengan syok (terdapat kegagalan sirkulasi). 
+ Anak tidak dapat minum dengan adekuat, asupan sulit, walaupun 
+tidak ada  kegagalan sirkulasi.
+ Keluarga tidak mampu melakukan perawatan di rumah 
+dengan adekuat, walaupun DBD tanpa syok.  
+2. Darah, Pembentukan Darah dan Sistem Imun 
+ 
+
+2.1 Anemia Defisiensi Besi (4A) 
+ICD-10 : 280 Iron Deficiency Anemias  
+2.1.1 Pemeriksaan Penunjang 
+ Pemeriksaan darah: hemoglobin (Hb), hematokrit (Ht), leukosit, 
+trombosit, jumlah eritrosit, morfologi darah tepi (apusan darah 
+tepi), MCV, MCH, MCHC, feses rutin, dan urin rutin. 
+ Pemeriksaan Khusus (dilakukan di layanan sekunder) 
+serum iron, TIBC, saturasi transferin, dan feritin serum.  
+2.1.2 Kriteria Rujukan 
+ Anemia tanpa gejala dengan kadar Hb <8 g/dL. 
+ Anemia dengan gejala tanpa  melihat kadar Hb segera dirujuk. 
+ Anemia berat dengan indikasi transfusi (Hb <7 g/dL). 
+ Anemia karena penyebab yang tidak termasuk kompetensi dokter 
+di layanan tingkat pertama misalnya anemia aplastik, anemia 
+hemolitik dan anemia megaloblastik.  
+ Jika didapatkan kegawatan (misal perdarahan aktif atau distres 
+pernafasan) pasien segera dirujuk.  
+2.2 HIV/AIDS Tanpa Komplikasi (4A) 
+ICD-10 : Z21 Asymptomatic Human Immunodeficiency Virus (HIV) infection status  
+2.2.1 Pemeriksaan Penunjang 
+a. Laboratorium 
+1) Hitung jenis leukosit : 
+Limfopenia dan CD4 hitung <350 (CD 4 sekitar 30% dari  
+jumlah total limfosit) 
+2) Tes HIV dengan ELISA dan dikonfirmasi Western Blot  
+3) Pemeriksaan DPL 
+b. Radiologi: X-ray torak 
+Sebelum melakukan tes HIV perlu dilakukan konseling 
+sebelumnya. 
+Terdapat dua macam pendekatan untuk tes HIV 
+1) Konseling dan tes HIV sukarela (KTS-VCT = Voluntary 
+Counseling and Testing ) 
+2) Tes HIV dan konseling atas inisiatif petugas kesehatan 
+(TIPK – PITC = Provider -Initiated Testing and Counseling ) 
+2.2.2 Kriteria Rujukan 
+ Setelah dinyatakan terinfeksi HIV maka pasien perlu 
+dirujuk ke Pelayanan Dukungan Pengobatan untuk 
+menjalankan serangkaian layanan yang meliputi penilaian 
+stadium klinis, penilaian imunologis dan penilaian virologi.  
+ Pasien HIV/AIDS dengan komplikasi.  
+ 
+2.3 Lupus Eritematosus Sistemik (3A) 
+ICD-10 : M32 Systemic Lupus Erythematosus  
+2.3.1 Pemeriksaan Penunjang 
+
+a. Laboratorium 
+1) Pemeriksaan darah perifer lengkap -> leukopeni, 
+trombositopeni, dan anemia.  
+2) Pemeriksaan serum kreatinin -> peningkatan serum 
+kreatinin. 
+3) Urinalisis menunjukkan -> eritrosit dan proteinuria. 
+b. Radiologi 
+X-ray Thoraks  ->  efusi pleura. 
+2.3.2 Kriteria Rujukan 
+a. Setiap pasien yang di diagnosis sebagai LES atau curiga LES 
+harus dirujuk ke dokter spesialis penyakit dalam atau spesialis 
+anak untuk memastikan diagnosis  
+ 
+b. Pada pasien LES manifestasi berat atau mengancam nyawa  
+perlu segera dirujuk ke pelayanan kesehatan tersier bila 
+memungkinkan. 
+2.3 Limfadenitis (4A) 
+ICD X : B70, acute lymphadenitis  
+ 
+2.3.1 Pemeriksaan Penunjang 
+ Pemeriksaan skrining TB: BTA Sputum,  LED, Mantoux  Test. 
+ Laboratorium: Darah perifer lengkap. 
+2.3.2 Kriteria rujukan 
+a. Kegagalan untuk mengecil setelah 4 -6 minggu dirujuk untuk 
+mencari penyebabnya (indikasi untuk dilaksanakan biopsi 
+kelenjar getah bening). 
+b. Biopsi dilakukan bila terdapat tanda dan gejala yang 
+mengarahkan kepada keganasan, KGB  yang menetap atau 
+bertambah besar dengan pengobatan yang tepat, atau diagnosis 
+belum dapat ditegakkan. 
+3. Digestive 
+3.1 Stomatitis (4A) 
+ICD-10 :    
+K12. Stomatitis and related lesions 
+K12.0. Recurrent  oral aphtae 
+K12.1. Other form of stomatitis 
+   3.1.1 Klasifikasi 
+ Stomatitis Aftosa Rekurens (SAR) 
+Pemeriksaan penunjang : DPL dan MCV, MCH, MCHC 
+ Stomatitis Herpes 
+ 
+
+3.1.2 Kriteria Rujukan 
+ 
+a. Gejala-gejala ekstraoral yang mungkin terkait penyakit sistemik 
+yang mendasari, seperti: lesi genital, kulit, atau mata, gangguan 
+gastrointestinal, penurunan berat badan, rasa lemah, batuk 
+kronik, demam, limfadenopati, hepatomegali, splenomegali. 
+b. Gejala dan tanda yang tidak khas, misalnya: onset pada usia dewasa 
+akhir atau lanjut, perburukan dari aftosa, lesi yang amat parah, tidak 
+adanya perbaikan dengan tatalaksana kortikosteroid topikal. 
+c. Adanya lesi lain pada rongga mulut, seperti: kandidiasis, glositis, 
+perdarahan, bengkak, atau nekrosis pada gingiva, leukoplakia, sarkoma 
+kaposi. 
+ 
+3.2 Refluksgastroesofageal(4A)  
+ICD-10 : K21.9Gastro-oesophageal reflux disease 
+without oesophagitis 
+3.2.1 Hasil Pemeriksaan Fisik dan penunjang sederhana (Objective)  
+Pemeriksaan Fisik 
+Tidak terdapat tanda spesifik untuk GERD. Tindakan untuk 
+pemeriksaan  adalah  dengan  pengisian  kuesioner  GERD.  Bila
+hasilnya positif, maka dilakukan tes dengan pengobatan PPI (Proton 
+Pump Inhibitor ). 
+3.2.2 Kriteria Rujukan 
+a. Pengobatan empirik tidak menunjukkan hasil 
+b. Pengobatan empirik menunjukkan hasil namun kambuh 
+kembali 
+c. Adanya alarm symptom: 
+1) Berat badan menurun 
+2) Hematemesis melena 
+3) Disfagia (sulit menelan) 
+4) Odinofagia (sakit menelan) 
+5) Anemia 
+ 
+3.3 Gastritis (4A) 
+ICD-10 : K29.7 Gastritis,  unspecified  
+ 
+3.3.1 Pemeriksaan Penunjang 
+Tidak diperlukan, kecuali pada gastritis kronis dengan melakukan 
+pemeriksaan: 
+a. Darah rutin. 
+b. Untuk mengetahui infeksi Helicobacter  pylori: pemeriksaan 
+Ureabreath  test dan feses. 
+
+c. Rontgen dengan barium enema. 
+d. Endoskopi. 
+ 
+3.3.2 Kriteria rujukan 
+a. Bila 5 hari pengobatan belum ada perbaikan. 
+b. Terjadi komplikasi. 
+c. terdapat alarm symptoms  
+ 
+ 
+3.4 Intoleransi Makanan(4A) 
+ICD-10 : K90.4 Malabsorption due to intolerance  
+3.4.1 Kriteria Rujukan 
+Perlu dilakukan konsultasi ke layanan sekunder bila keluhan tidak 
+menghilang walaupun tanpa terpapar.  
+ 
+3.5 Malabsorbsi Makanan(3A) 
+ICD-10 : K90.9 Intestinal malabsorbtion, unspecified  
+3.5.1 Pemeriksaan Penunjang 
+a. Darah perifer lengkap: anemia mikrositik hipokrom karena 
+defisiensi besi atau anemia makrositik karena defisiensi asam 
+folat dan vitamin B12. 
+b. Radiologi: foto polos abdomen 
+3.5.2 Kriteria Rujukan 
+Perlu dilakukan konsultasi ke spesialis penyakit dalam untuk  
+mencari penyebab malabsorbsi kemudian ditatalaksana sesuai 
+penyebabnya. 
+3.6 Demam Tifoid (4A) 
+ICD-10 :  A01.1 typhoid fever  
+3.6.1 Pemeriksaan Penunjang 
+a. Darah perifer lengkap beserta hitung jenis leukosis 
+leukopenia/leukositosis/jumlah leukosit normal, limfositosis 
+relatif, monositosis, trombositopenia (ringan), anemia,
+
+b. Serologi 
+1) IgM antigen O9 Salmonella Typhi (Tubex TF)  pada 4-5 hari 
+pertama demam 
+2) Tes Widal tidak direkomendasi 
+ Dilakukan setelah demam berlangsung 7 hari. 
+ Interpretasi hasil positif bila titer aglutinin O minimal 
+1/320 atau terdapat kenaikan titer hingga 4 kali lipat 
+pada pemeriksaan ulang dengan interval 5 – 7 hari. 
+ Hasil pemeriksaan Widal positif palsu sering terjadi 
+oleh karena reaksi silang dengan non-typhoidal 
+Salmonella , enterobacteriaceae , daerah endemis 
+infeksi dengue dan malaria, riwayat imunisasi tifoid 
+dan preparat antigen komersial yang bervariasi dan 
+standaridisasi kurang baik. Oleh karena itu, 
+pemeriksaan Widal tidak direkomendasi jika hanya 
+dari 1 kali pemeriksaan serum akut karena terjadinya 
+positif palsu tinggi yang dapat mengakibatkan over- 
+diagnosis dan over-treatment . 
+c. Kultur Salmonella  typhi (gold standard) 
+Dapat dilakukan pada spesimen: 
+1) Darah : Pada minggu pertama sampai
+ akhir minggu ke -2 sakit, saat demam 
+tinggi 
+2) Feses : Pada minggu kedua sakit 
+3) Urin :    Pada minggu kedua atau ketiga sakit 
+4) Cairan empedu  : Pada stadium lanjut penyakit, untuk 
+mendeteksi carriertyphoid  
+d. Pemeriksaan penunjang lain sesuai indikasi klinis, misalnya: 
+SGOT/SGPT, kadar lipase dan amilase  
+ 
+3.7 Gastroenteritis(Kolera/Giardiasis) (4A) 
+ICD-10: A09 Diarrhoea and gastroenteritis of presumed infection origin 
+ 
+3.7.1 Kriteria Rujukan 
+a. Tanda dehidrasi berat 
+b. Terjadi penurunan kesadaran 
+c. Nyeri perut yang signifikan 
+d. Pasien tidak dapat minum oralit 
+e. Tidak ada infus set serta cairan infus di fasilitas pelayanan  
+
+ 
+3.8 Disentri Basiler Dan Disentri Amuba (4A) 
+ICD-10 : A06.0 Acute amoebic dysentery 
+3.8.1. Pemeriksaan Penunjang 
+Pemeriksaan tinja secara langsung terhadap kuman penyebab. 
+ 
+3.8.2 Kriteria Rujukan 
+Pada pasien dengan kasus berat perlu  dirawat intensif 
+dan konsultasi ke pelayanan kesehatan sekunder (spesialis 
+penyakit dalam). 
+ 
+3.9 Perdarahan Gastrointestinal (3B) 
+No. ICPC-2 : D14 Haematemesis/vomiting 
+blood D15 Melaena 
+D16 Rectal Bleeling 
+No. ICD-10 : K92.2 Gastrointestinal haemorrhage, 
+unspecified K62.5  Haemorrhage of anus and 
+rectum 
+ 
+   PERDARAHAN SALURAN CERNA BAGIAN ATAS
+
+3.9.1 Pemeriksaan Penunjang  
+1) Laboratorium darah lengkap 
+2) X ray thoraks 
+  3.9.2 Kriteria Rujukan 
+ Terhadap pasien yang diduga kuat karena ruptura varises esophagus  
+di rujuk ke pelayanan kesehatan sekunder  
+ Bila perdarahan tidak berhenti dengan penanganan awal di layanan 
+tingkat pertama 
+ Bila terjadi anemia berat 
+PERDARAHAN SALURAN CERNA BAGIAN BAWAH  
+3.9.3 Pemeriksaan Penunjang 
+Pemeriksaan darah perifer lengkap, feses rutin dan tes darah 
+samar. 
+ 
+  3.9.4 Kriteria Rujukan 
+ Perdarahan saluran cerna bagian bawah yang terus menerus 
+ 
+ Rujuk ke pelayanan kesehatan sekunder untuk diagnosis  
+definitif bila tidak dapat ditegakkan di fasilitas pelayanan 
+kesehatan tingkat pertama  
+ 
+3.10 Hemoroid Grade 1-2 (4A) 
+No. ICPC-2 : D95 Anal fissure/perianal  abscess 
+No. ICD-10 : I84 Haemorrhoids  
+3.10.1 Pemeriksaan Penunjang 
+ Pemeriksaan darah rutin, bertujuan untuk mengetahui adanya 
+anemia dan infeksi. 
+3.10.2 Kriteria Rujukan  
+ Hemoroid interna grade 2, 3, dan 4 dan 
+hemoroid eksterna memerlukan penatalaksanaan di 
+pelayanan kesehatan sekunder.  
+ 
+ 3.11 Hepatitis  A (4A)  
+No. ICPC-2  : D72 Viral Hepatitis 
+No. ICD-10 : B15 Acute Hepatitis A 
+3.11.1 Pemeriksaan Penunjang  
+ Tes laboratorium urin (bilirubin di dalam urin) 
+ Pemeriksaan darah : peningkatan kadar bilirubin 
+dalam darah, kadar SGOT dan SGPT  ≥ 2x nilai 
+normal tertinggi, dilakukan pada fasilitas 
+pelayanan kesehatan tingkat pertama yang lebih 
+lengkap. 
+
+ IgM anti HAV (di layanan tingkat lanjutan). 
+ 
+ 
+3.11.2 Kriteria Rujukan 
+ Penegakan diagnosis dengan pemeriksaan penunjang 
+laboratorium 
+ Penderita Hepatitis A dengan keluhan ikterik yang menetap 
+disertai keluhan yang lain.  
+ Penderita Hepatitis A dengan penurunan kesadaran dengan 
+kemungkinan ke arah ensefalopati hepatik. 
+ 
+ 
+3.12 Hepatitis  B (3A)  
+No. ICPC-2  : D72 Viral Hepatitis 
+No. ICD-10 : B16 Acute Hepatitis B  
+3.12.1 Pemeriksaan Penunjang 
+ Tes laboratorium urin (bilirubin di dalam urin) 
+ Peningkatan kadar bilirubin dalam darah, kadar 
+SGOT dan SGPT ≥ 2x nilai normal tertinggi, 
+dilakukan pada fasilitas pelayanan kesehatan 
+tingkat pertama yang lebih lengkap. 
+ HBsAg (di pelayanan kesehatan sekunder) 
+ 
+3.12.2 Kriteria Rujukan 
+ Penegakan diagnosis dengan pemeriksaan
+ penunjang laboratorium di pelayanan kesehatan 
+sekunder 
+ Penderita hepatitis B dengan keluhan ikterik yang 
+menetap disertai keluhan yang lain.  
+3.13 Kolesistitis (3B)  
+No. ICPC-2 : D98 Cholecystitis/cholelithiasis  
+No. ICD-10  : K81.9 Cholecystitis, unspecified  
+3.13.1 Pemeriksaan Penunjang 
+ Laboratorium darah menunjukkan adanya leukositosis  
+3.13.2 Kriteria rujukan 
+ Pasien yang telah terdiagnosis kolesistitis dirujuk ke 
+layanan sekunder (spesialis penyakit dalam) 
+sedangkan bila terdapat indikasi untuk pembedahan 
+pasien dirujuk pula ke spesialis bedah.  
+3.14 Apendisitis Akut 
+                         No. ICPC-2 : S87 (Appendicitis) 
+No. ICD-10 : K.35.9 (Acute appendicitis) 
+3.14.1 Pemeriksaan Penunjang 
+a. Laboratorium darah perifer lengkap 
+
+1) 70-90% hasil lab -> nilai leukosit dan neutrofil akan 
+meningkat. 
+2) Pada anak lekositosis 11.000 -14.000/mm3, pemeriksaan 
+hitung jenis pergeseran ke kiri hampir 75%.  
+3) Jika jumlah lekosit lebih dari 18.000/mm3 maka 
+umumnya sudah terjadi perforasi dan peritonitis.  
+4) Pemeriksaan urinalisa menyingkirkan kelainan urologi yang 
+menyebabkan nyeri abdomen. 
+5) Pengukuran kadar HCG bila dicurigai kehamilan ektopik 
+pada wanita usia subur.  
+b. Foto polos abdomen 
+ Pada apendisitis akut, pemeriksaan foto polos 
+abdomen tidak banyak membantu..  
+ polos abdomen supine pada abses appendik kadang - 
+kadang memberi pola bercak udara dan air fluid level 
+pada posisi berdiri/LLD (dekubitus), kalsifikasi bercak 
+rim-like (melingkar) sekitar perifer mukokel yang 
+asalnya dari appendik. 
+3.14.3 Penatalaksanaan di faskes sebelum dirujuk:  
+ Bed rest total posisi fowler (anti Trandelenburg ) 
+ Pasien dengan dugaan apendisitis sebaiknya 
+tidak diberikan apapun melalui mulu t 
+ Cairan intravena untuk koreksi dehidrasi. 
+ Pipa nasogastrik dipasang untuk mengosongkan 
+lambung agar mengurangi distensi abdomen dan 
+mencegah muntah. 
+3.14.2 Kriteria Rujukan 
+Pasien yang telah terdiagnosis harus dirujuk ke layanan 
+sekunder untuk dilakukan operasi cito.  
+3.15 Peritonitis (3B) 
+ICD-10 : K65.9 Peritonitis, unspecified  
+3.15.1 Pemeriksaan Penunjang 
+Pemeriksaan penunjang tidak dilakukan di layanan 
+tingkat pertama untuk menghindari keterlambatan dalam 
+melakukan rujukan. 
+3.15.2 Kriteria Rujukan  
+Rujuk ke layanan sekunder yang memiliki dokter spesialis bedah.  
+3.16 Parotitis (4A) 
+ICD-10 : B26 Mumps 
+ 
+3.16.1 Pemeriksaan Penunjang  
+Pemeriksaan penunjang dapat dilakukan untuk 
+menentukan etiologi pada kasus parotitis bakterial atau 
+parotitis akibat penyakit sistemik tertentu, misalnya HIV, 
+Sjogren syndrome , tuberkulosis. 
+3.16.2 Kriteria Rujukan 
+
+ Parotitis dengan komplikasi 
+ Parotitis akibat kelainan sistemik, seperti HIV, 
+tuberkulosis, dan Sjogren  syndrome  
+3.17 Askariasis (Infeksi Cacing Gelang) (4A) 
+ICD-10 : B77.9 Ascariaris unspecified  
+ 3.17.1 Pemeriksaan Penunjang 
+ 
+Pemeriksaan penunjang untuk penyakit ini adalah 
+dengan melakukan pemeriksaan tinja secara langsung. 
+Adanya telur dalam tinja memastikan diagnosis Askariasis.  
+3.18 Ankilostomiasis  (Infeksi Cacing Tambang) (4A) 
+    ICD-10 : B76.0 Ankylostomiasis  
+ B76.1 Necatoriasis  
+3.18.1 Pemeriksaan Penunjang 
+Pemeriksaan mikroskopik pada tinja segar 
+ditemukan telur atau larva atau cacing dewasa.  
+3.19 Skistosomiasis (4A) 
+ICD-10 : B65.9 Skistosomiasis,unspecified  
+B65.2 Schistomiasis due to S. Japonicum 
+3.19.1 Pemeriksaan Penunjang 
+Penemuan telur cacing pada spesimen tinja dan pada sedimen 
+urin. 
+3.19.2 Kriteria Rujukan  
+Pasien yang didiagnosis dengan skistosomiasis
+ (kronis) disertai komplikasi. 
+3.20 Taeniasis (4A) 
+   ICD-10 : B68.9 Taeniasis 
+3.20.1 Pemeriksaan Penunjang 
+ Pemeriksaan laboratorium mikroskopik 
+dengan menemukan telur dalam spesimen tinja 
+segar. 
+ Secara makroskopik dengan menemukan proglotid pada 
+tinja. 
+ Pemeriksaan laboratorium darah tepi: dapat 
+ditemukan eosinofilia, leukositosis, LED 
+meningkat. 
+ 
+3.20.2 Kriteria Rujukan  
+ Bila ditemukan tanda-tanda yang mengarah pada 
+sistiserkosis. 
+3.21 Strongiloidiasis  (4A) 
+ICD-10 : B78.9 Strongiloydiasis 
+
+3.20.1 Pemeriksaan Penunjang 
+ Pemeriksaan lab mikroskopik: larva rabditiform dalam 
+tinja segar, atau cacing dewasa Strongyloides stercoralis . 
+ Pemeriksaan laboratorium darah eosinofilia atau 
+hipereosinofilia, walaupun pada banyak kasus jumlah sel 
+eosinofilia normal. 
+3.20.2 Kriteria Rujukan  
+ Pasien strongyloidiasis dengan keadaan 
+imunokompromais seperti penderita AIDS  
+4. Mata 
+4.1 Mata Kering (4A) 
+   ICD-10 : H04.1 Otherdisorders of lacrimal gland 
+ 4.1.1 Pemeriksaan Fisik 
+ Visus normal 
+ Terdapat foamy  tears  pada konjungtiva forniks 
+ Penilaian produksi air mata dengan tes Schirmer  
+menunjukkan hasil <10 mm (nilai normal ≥20 mm). 
+ 
+4.1.2 Kriteria Rujukan 
+ Dilakukan rujukan ke spesialis mata jika keluhan 
+tidak berkurang setelah terapi atau timbul 
+komplikasi. 
+4.2 Buta Senja(4A) 
+ICD-10 : H53.6 Night blindness  
+Penatalaksanaan 
+ Pada defisiensi vitamin A, diberikan vitamin A dosis tinggi. 
+ Lubrikasi kornea. 
+ Pencegahan terhadap infeksi sekunder dengan 
+tetes mata antibiotik. 
+ 
+ 
+ 
+ 4.3 Hordeolum(4A) 
+ICD-10 : H00.0 Hordeolum  and other deep inflammation  of eyelid 
+4.3.1 Rencana Tindak Lanjut 
+Bila dengan pengobatan konservatif tidak 
+berespon dengan baik, maka prosedur  pembedahan 
+mungkin diperlukan untuk membuat drainase pada 
+hordeolum. 
+4.3.2 Kriteria rujukan 
+
+ Bila tidak memberikan respon dengan pengobatan 
+konservatif 
+ Hordeolum berulang 
+4.4 Konjungtivitis (4A)  
+4.4.1 Klasifikasi  
+ Konjungtivitis infeksi, ICD-10 : H10.9 Conjunctivitis,  
+unspecified  
+ Konjungtivitis alergi, ICD-10 : H10.1 Acute  atopic  
+conjunctivitis  
+4.4.2 Pemeriksaan Penunjang (bila diperlukan) 
+ Sediaan langsung swab konjungtiva dengan 
+perwarnaan Gram atau Giemsa 
+ Pemeriksaan sekret dengan  
+perwarnaan biru metilen pada kasus 
+konjungtivitis gonore 
+4.4.3 Kriteria rujukan 
+ Jika terjadi komplikasi pada kornea 
+ Bila tidak ada respon perbaikan terhadap 
+pengobatan yang diberikan 
+4.5 Blefaritis (4A) 
+No. ICPC-2 : F72 Blepharitis/stye/chalazion  
+No. ICD-10 : H01.0 Blepharitis  
+4.5.1 Kriteria Rujukan 
+Pasien dengan blefaritis perlu dirujuk ke layanan sekunder 
+(dokter spesialis  mata) bila terdapat minimal satu dari kelainan 
+di bawah ini: 
+ Tajam penglihatan menurun 
+ Nyeri sedang atau berat 
+ Kemerahan yang berat atau kronis 
+ Terdapat keterlibatan kornea 
+ Episode rekuren 
+ Tidak respon terhadap terapi  
+4.6 Perdarahan Subkonjungtiva(4A) 
+No. ICPC-2 : F75 Contusion/ haemorrhage eye
+ 
+No. ICD-10: H57.8 Other specified  disorders  of eye and adnexa  
+4.6.1 Kriteria rujukan 
+Perdarahan subkonjungtiva harus segera dirujuk ke 
+spesialis mata jika ditemukan penurunan visus.  
+4.7 Benda Asing di Konjungtiva(4A) 
+No. ICPC-2 : F76 Foreign  body in eye 
+
+No. ICD-10 : T15.9 Foreign  body on external  eye, part unspecified  
+4.7.1 Kriteria Rujukan 
+ Bila terjadi penurunan visus 
+ Bila benda asing tidak dapat dikeluarkan, misal: 
+karena keterbatasan fasilitas  
+4.8 Astigmatisme(4A) 
+No. ICPC-2  : F91 Refractive error 
+No. ICD-10: H52.2 Astigmatisme  
+ 
+4.8.1 Kriteria Rujukan 
+ Koreksi dengan kacamata tidak memperbaiki visus, atau 
+ Ukuran lensa tidak dapat ditentukan (misalnya 
+astigmatisme berat). 
+4.9 Hipermetropia(4A) 
+No. ICPC-2 : F91 Refractive error 
+No. ICD-10 : H52.0 Hypermetropia ringan   
+4.9.1 Kriteria rujukan 
+Rujukan dilakukan jika timbul komplikasi. 
+4.10 Miopia Ringan(4A) 
+No. ICPC-2 : F91 Refractive error 
+No. ICD-10 : H52.1 Myopia 
+ 
+4.10.1 Kriteria rujukan 
+ Kelainan refraksi yang progresif 
+ Kelainan refraksi yang tidak maju dengan 
+koreksi atau tidak ditemukan ukuran lensa 
+yang memberikan perbaikan visus  
+ 
+ 
+ Kelainan yang tidak maju dengan pinhole. 
+ 
+4.11 Presbiopia(4A) 
+No. ICPC-2 : F91 Refractive  error 
+No. ICD-10 : H52.4 Presbyopia  
+4.11.1 Konseling dan Edukasi 
+ Memberitahu pasien dan keluarga bahwa 
+presbiopia merupakan kondisi degeneratif yang 
+dialami hampir semua orang dan dapat 
+dikoreksi dengan kacamata.  
+
+ Pasien perlu kontrol setiap tahun, untuk memeriksa 
+apakah terdapat perubahan ukuran lensa koreksi.  
+4.12 Katarak Pada Pasien Dewasa(2) 
+No. ICPC-2 : F92 Cataract  
+No. ICD-10 : H26.9 Cataract,  unspecified  
+4.12.1 Kriteria Rujukan 
+ Katarak matur 
+ Gangguan penglihatan yang signifikan  
+ Timbul komplikasi 
+4.13 Glaukoma Akut(3B) 
+No. ICPC-2 : F93 Glaucoma  
+No. ICD-10 : H40.2 Primary  angle-closure  glaucoma  
+4.13.1 Pemeriksaan Penunjang 
+Tidak dilakukan pada fasilitas pelayanan kesehatan tingkat 
+pertama. 
+4.13.2 Kriteria Rujukan 
+Pada glaukoma akut, rujukan dilakukan setelah 
+penanganan awal di layanan tingkat pertama.  
+4.14 Glaukoma  Kronis(3B) 
+No. ICPC-2 : F93 Glaucoma  
+No. ICD-10 : H40.2 Primary  angle-closure  glaucoma  
+4.14.1 Pemeriksaan Penunjang 
+Tidak dilakukan pada fasilitas pelayanan kesehatan tingkat pertama.  
+        4.14.2 Kriteria Rujukan  
+Pada glaukoma kronik, rujukan dilakukan segera 
+setelah penegakan diagnosis. 
+4.15 Trikiasis(4A) 
+No ICPC-2 : F99. Eye / adnexa disease, other 
+No ICD-10 : H02. Entropion  and trichiasis  of eyelid 
+4.15.1 Kriteria Rujukan 
+  Jika tatalaksana awal tidak membantu 
+ Terjadi penurunan visus 
+ Terjadi kerusakan kornea 
+ Bila pasien menghendaki tatalaksana langsung di 
+layanan sekunder 
+ 
+4.16 Episkleritis(4A) 
+No ICPC-2 : F99. Eye / adnexa disease, other 
+
+No ICD-10 : H15.1. Episcleritis  
+ 
+4.10.1 Hasil Pemeriksaan Fisik dan Penunjang Sederhana  
+Episkleritis terbagi menjadi dua tipe, yaitu nodular 
+dan simpel. Secara umum, tanda dari episkleritis adalah:  
+ Kemerahan hanya melibatkan satu bagian dari area 
+episklera 
+ episkleritis, penetesan Fenil Efedrin 2,5% akan 
+mengecilkan kongesti dan mengurangi kemerahan.  
+ episkleritis nodular, ditemukan nodul kemerahan berbatas 
+tegas di bawah konjungtiva.  
+ Hasil pemeriksaan visus dalam batas normal. 
+ Mata berair, dengan sekret yang jernih dan encer.  
+ 
+4.17 Trauma Kimia Mata (3A)  
+No. ICPC-2 : F79 Injury  eye other 
+No. ICD-10 : T26 Burn and corrosion confined to eye and adnexa  
+4.17.1 Kriteria  Rujukan
+ 
+Setelah penanganan awal dengan irigasi, rujuk pasien ke 
+dokter spesialis mata untuk tatalaksana lanjut.  
+4.18 Laserasi Kelopak Mata (3B) 
+No. ICPC-2 : F79 Injury  eye other 
+No. ICD-10 : S01.1Open wound of eyelid and periocular area  
+4.18.1Penatalaksanaan 
+a. Bersihkan luka apabila diyakini bola mata intak 
+b. Pertimbangkan pemberian profilaksis tetanus 
+c. Antibiotik sistemik 
+d. Segera rujuk ke dokter spesialis mata untuk mendapatkan 
+penanganan secepatnya 
+4.19 Hifema (3A) 
+ICD-10 : H21.0 Hyphaema  
+4.19.1 Pemeriksaan Penunjang 
+Pemeriksaan tekanan intraokular dengan Tonometer Schiotz 
+4.19.2 Kriteria Rujukan 
+Semua pasien yang didiagnosis dengan hifema perlu 
+dirujuk ke dokter spesialis mata  
+4.20 Retinopati  Diabetik(2) 
+No. ICPC-2 : F83 Retinopathy  
+No. ICD-10 : H36.0 Diabetic retinopathy  
+4.20.1 Kriteria Rujukan 
+
+Setiap pasien diabetes yang ditemukan tanda -tanda 
+retinopati diabetik sebaiknya dirujuk ke dokter mata  
+5. Telinga 
+5.1 Otitis Externa(4A) 
+ICD-10 : H60.9 Otitis Externa, unspecified  
+5.1.1 Penatalaksanaan 
+a. Non-medikamentosa: 
+1) Membersihkan liang telinga secara hati-hati dengan 
+pengisap atau kapas yang dibasahi dengan H 2O2 3%. 
+2) Bila terdapat abses, dilakukan insisi dan drainase. 
+b. Medikamentosa: 
+1) Topikal 
+a) Larutan antiseptik povidon  iodine 
+b) OE akut sirkumskripta pada stadium infiltrat: 
+ Salep ikhtiol, atau 
+ Salep antibiotik: Polymixin-B, Basitrasin. 
+c) OE akut difus: Tampon yang telah diberi campuran 
+Polimyxin-B, Neomycin, Hidrocortisone, dan anestesi 
+topikal. 
+2) Sistemik 
+a) Antibiotik sistemik diberikan bila infeksi cukup berat. 
+b) Analgetik, seperti Paracetamol atau Ibuprofen dapat 
+diberikan. 
+5.1.2 Kriteria Rujukan 
+a) Otitis eksterna dengan komplikasi 
+b) Otitis eksterna maligna 
+5.2 Otitis Media Akut (4A) 
+ICD-10 : H65.0. Acute serous otitis media  
+H65.1. Other acu te nonsuppurative otitis media  
+H66.0 Acute suppurative  otitis media 
+ 5.2.1 Pemeriksaan Penunjang 
+Audiometri nada murni, bila fasilitas tersedia 
+5.2.2 Kriteria Rujukan 
+ Jika terdapat indikasi miringotomi. 
+ Bila terjadi komplikasi dari otitis media akut. 
+ 
+ 
+
+5.3 Otitis Media Supuratif Kronik(3A) 
+No. ICPC-2 : H74. Chronic otitis media 
+No. ICD-10 : H66.1. Chronic tubotympanic suppurative otitis media  
+H66.2. Chronic atticoantral suppurative otitis media  
+H66.3. Other chronic suppurative otitis media  
+5.3.1 Pemeriksaan Penunjang 
+ Tes garputala Rinne, Weber, Schwabach menunjukkan 
+jenis ketulian yang dialami pasien  
+ Audiometri nada murni 
+ Foto mastoid (bila tersedia) 
+5.3.2 Kriteria Rujukan 
+a. OMSK tipe bahaya 
+b. Tidak ada perbaikan atas terapi yang dilakukan 
+c. Terdapat komplikasi ekstrakranial maupun intrakranial 
+d. Perforasi menetap setelah 2 bulan telinga kering 
+ 5.4 Benda Asing Di Telinga(3A) 
+No. ICPC-2 : H76. Foreign  body in ear 
+No. ICD-10 : T16. Foreign  body in ear 
+5.4.1 Pemeriksaan Fisik 
+Pemeriksaan MAE dengan senter / lampu kepala / otoskop 
+menunjukkan adanya benda asing, edema dan hiperemia liang  
+telinga luar, serta dapat disertai sekret.  
+5.4.2 Kriteria Rujukan : Jika benda asing tidak berhasil dikeluarkan  
+5.5 Serumen prop(4A) 
+   ICD-10 : H61.2 Impacted cerumen  
+   5.5.1 Kriteria Rujukan 
+Bila terjadi komplikasi akibat tindakan pengeluaran serumen. 
+Kardiovaskuler(3B)  
+6.2 Angina Pektoris Stabil (3B) 
+No. ICPC-2 : K74 Ischaemic heart disease with angina  
+No. ICD-10 : I20.9 Angina pectoris, unspecified  
+6.2.1 Pemeriksaan Penunjang 
+ EKG, X-ray Thorax 
+6.2.2 Kriteria Rujukan 
+Dilakukan rujukan ke layanan sekunder (spesialis  jantung atau 
+spesialis penyakit dalam) untuk tatalaksana lebih lanjut.  
+6.3 Infark Miokard (3B) 
+ICD-10 : I21.9 Myocardial infarction, unspecified  
+
+6.3.1 Pemeriksaan Penunjang : EKG. 
+6.3.2 Kriteria Rujukan 
+Segera dirujuk ke layanan sekunder dengan spesialis jantung atau 
+spesialis penyakit dalam  
+6.4 Takikardia(3B) 
+No. ICPC-2 : K79 Paroxysmal Tachicardy  
+No. ICD-10 : R00.0 Tachicardy Unspecified 
+I47.1 Supraventicular Tachicardy  
+I47.2 Ventricular Tachicardy  
+6.4.1 Pemeriksaan Penunjang : EKG 
+6.4.2 Kriteria Rujukan 
+Segera rujuk setelah pertolongan pertama dengan 
+pemasangan infus dan oksigen.  
+6.5 Gagal Jantung Akut(3B) dan Kronik(3A) 
+No. ICPC-2 : K77 Heart failure  
+No. ICD-10 :I50.9 Heart failure,  unspecified  
+6.5.1 Pemeriksaan Penunjang  
+ X Ray thoraks   
+ EKG 
+ Darah perifer lengkap 
+6.5.2 Kriteria Rujukan 
+ Pasien dengan gagal jantung harus dirujuk ke fasilitas pelayanan 
+kesehatan sekunder yang memiliki dokter spesialis jantung atau 
+spesialis penyakit dalam untuk perawatan maupun pemeriksaan 
+lanjutan seperti ekokardiografi.  
+6.6 Cardiorespiratory ARREST(3B)  
+No. ICPC-2 : K80 cardiac  arrhytmia  NOS 
+No. ICD-10 : R09.2 Respiratory  arrest/ Cardiorespiratory failure  
+6.6.1 Pemeriksaan Penunjang 
+Gambaran EKG biasanya menunjukkan gambaran VF 
+6.6.2 Kriteria rujukan 
+Setelah sirkulasi spontan kembali ( Return of Spontaneous 
+Circulation/ROSC ) pasien dirujuk ke layanan sekunder untuk 
+tatalaksana lebih lanjut. 
+ 6.7 Hipertensi Esensial (4A) 
+ICD-10 : I10 Essential (primary) hypertension  
+6.7.1 Pemeriksaan Penunjang 
+ Lab:  Urinalisis  (proteinuria),  tes  gula  darah,  profil  lipid,  
+ureum, kreatinin 
+
+ X raythoraks  
+ EKG 
+ Funduskopi 
+6.7.2 Kriteria Rujukan 
+ Hipertensi dengan komplikasi 
+ Resistensi hipertensi 
+ Hipertensi emergensi (hipertensi dengan tekanan darah 
+sistole>180) 
+ 
+7. Muskuloskeletal 
+7.1 Fraktur Terbuka (3B) 
+No. ICPC-2 : L76 fracture  other 
+No. ICD-10 : T14 fracture of  unspecified body 
+7.1.1Pemeriksaan Fisik 
+a) Inspeksi (look) 
+Adanya luka terbuka pada kulit yang dapat berupa 
+tusukan tulang yang tajam keluar menembus kulit atau dari 
+luar oleh karena tertembus, misalnya oleh peluru atau 
+trauma langsung dengan fraktur yang terpapar dengan dunia 
+luar. 
+b) Palpasi (feel) 
+• Robekan kulit yang terpapar dunia luar 
+• Nyeri tekan 
+• Terabanya jaringan tulang yang menonjol keluar 
+• Adanya deformitas 
+• Panjang anggota gerak berkurang 
+dibandingkan sisi yang sehat 
+c) Gerak (move) 
+Tidak dapat digerakkan  
+7.1.2 Pemeriksaan Penunjang  
+Pemeriksaan radiologi, berupa: Foto polos dilakukan 
+pemeriksaan dalam proyeksi AP dan lateral  
+7.1.3 Kriteria Rujukan 
+Pasien segera dirujuk setelah kondisi lebih stabil dengan 
+tetap mengawasi tanda vital
+7.2 Fraktur Tertutup(3B) 
+No. ICPC-2 : L76 fracture  other  
+
+No. ICD-10 : T14 fracture  of unspecified  body 
+7.2.1 Pemeriksaan Penunjang 
+Pemeriksaan radiologi berupa foto polos dilakukan 
+pemeriksaan dalam proyeksi AP dan lateral.  
+7.2.2 Kriteria Rujukan: 
+Pasien segera dirujuk setelah kondisi lebih stabil dengan 
+tetap mengawasi tanda vital.  
+7.3 Polimialgia Reumatik(3A) 
+ICPC-2: L99 Musculosceletal disease other  
+ICD-10 : M53.3 Polymyalgia rheumatica  
+7.3.1 Pemeriksaan Fisik Patognomonis 
+Tanda-tanda dan gejala polymyalgia  rheumatic  tidak spesifik, gejala 
+umum :penampilan lelah, pembengkakan ekstremitas distal dengan 
+pitting edema. 
+Temuan muskuloskeletal sebagai berikut: 
+a. Kekuatan otot normal, tidak ada atrofi otot 
+b. Nyeri pada bahu dan pinggul dengan gerakan 
+c. Sinovitis transien pada lutut, pergelangan tangan, dan sendi 
+sterno klavikula. 
+7.3.2 Pemeriksaan Penunjang 
+Pemeriksaan Laju Endap Darah (LED) 
+7.3.3 Kriteria Rujukan 
+Setelah ditegakkan dugaan diagnosis, pasien dirujuk ke 
+pelayanan kesehatan sekunder.  
+7.4 Artritis Reumatoid(3A) 
+No. ICPC-2 : L99 Musculosceletal disease other  
+No. ICD-10: M53.3 Polymyalgia rheumatica  
+7.4.1PemeriksaaPenunjang  
+ Pemeriksaan laju endap darah (LED) 
+ Pemeriksaan di pelayanan kesehatan sekunder atau
+ rujukan horizontal: 
+a). Faktor reumatoid (RF) serum. 
+b). Radiologi tangan dan kaki  
+ c). ACPA (anti-cyclic citrullinated peptide antibody) / anti-CCP 
+ 
+ 
+ d). CRP 
+e). Analisis cairan sendi 
+ f). Biopsi sinovium/ nodul rheumatoid 
+7.4.2 Kriteria rujukan 
+
+ Tidak membaik dengan pemberian obat anti inflamasi dan steroid dosis 
+rendah. 
+ RA dengan komplikasi. 
+ Rujukan pembedahan jika terjadi deformitas. 
+ 7.5 Artritis, Osteoartritis (3A) 
+No. ICPC-2 : L91 Osteoarthrosis  other 
+No. ICD-10 : M19.9 Osteoarthrosis  other 
+7.5.1 Pemeriksaan Penunjang : Radiografi 
+7.5.2 Kriteria Rujukan 
+ Ada komplikasi, termasuk komplikasi terapi COX 1 
+ Terdapat komorbiditas 
+ Bila nyeri tidak dapat diatasi dengan obat-obatan 
+ Jika curiga terdapat efusi sendi  
+ 
+7.6 Vulnus 
+No. ICPC-2 : S.16 Bruise  / Contusion  
+S.17 Abration / Scratch / Blister 
+S.18 Laceration  / Cut 
+No. ICD-10 : T14.1 Open wound  of unspecified  body region 
+Tingkat Kemampuan: 
+a. Vulnus laceratum, punctum 4A 
+b. Vulnus perforatum, penetratum 3B 
+ 
+7.6.1 Pemeriksaan Fisik dan Penunjang Sederhana  
+ Inspeksi: adanya kerusakan jaringan didaerah 
+trauma, ada perdarahan, edema sekitar area trauma, 
+melepuh, kulit warna kemerahan sampai kehitaman.  
+ Palpasi: nyeri tekan, atau anestesi.  
+  7.7 Lipoma (4A) 
+No. ICPC-2 : S78 Lipoma 
+No. ICD-10 : D17.9 Benign lipomatous neoplasm Tingkat  
+7.7.1 Pemeriksaan Penunjang  
+Dapat dilakukan tusukan jarum halus untuk mengetahui isi massa. 
+7.7.2 Kriteria rujukan: 
+ Ukuran massa > 6 cm dengan pertumbuhan yang cepat. 
+ Ada gejala nyeri spontan maupun tekan. 
+ Predileksi di lokasi yang berisiko bersentuhan dengan 
+pembuluh darah atau saraf.  
+
+8. Neurologi 
+8.1 Tension Headache(4A) 
+No. ICPC-2 : N95 Tension  Headache  
+No. ICD-10 : G44.2 Tension –type headache  
+8.1.1 Kriteria Rujukan 
+ Bila nyeri kepala tidak membaik maka dirujuk ke fasilitas 
+pelayanan kesehatan sekunder yang memiliki dokter 
+spesialis saraf. 
+ Bila depresi berat dengan kemungkinan bunuh diri maka 
+pasien harus dirujuk ke pelayanan sekunder yang memiliki 
+dokter spesialis jiwa. 
+8.2 Migren (4A) 
+No. ICPC-2 : N89 Migraine  
+No. ICD-10 : G43.9 Migraine,  unspecified  
+8.2.1 Pemeriksaan Penunjang 
+a). Dilakukan jika: 
+ Kelainan-kelainan struktural, metabolik dan penyebab lain yang 
+dapat menyerupai gejala migren.  
+ Dilakukan untuk menyingkirkan penyakit penyerta yang dapat 
+menyebabkan komplikasi.  
+ Menentukan dasar pengobatan dan untuk menyingkirkan 
+kontraindikasi obat-obatan yang diberikan.  
+b). Pencitraan (dilakukan di rumah sakit rujukan). 
+c). Neuroimaging  diindikasikan pada hal-hal, sebagai berikut: 
+ Sakit kepala yang pertama atau yang terparah seumur hidup 
+penderita. 
+ Perubahan pada frekuensi keparahan atau gambaran klinis pada 
+migren. 
+ Pemeriksaan neurologis yang abnormal. 
+ Sakit kepala yang progresif atau persisten. 
+ Gejala-gejala neurologis yang tidak memenuhi kriteria migren 
+dengan aura atau hal-hal lain yang memerlukan pemeriksaan lebih 
+lanjut. 
+ Defisit neurologis yang persisten. 
+ Hemikrania yang selalu pada sisi yang sama dan berkaitan dengan 
+gejala-gejala neurologis yang kontralateral  
+ Respon yang tidak adekuat terhadap terapi rutin. 
+ Gejala klinis yang tidak biasa. 
+ 
+ 
+8.2.2 Kriteria Rujukan 
+Pasien perlu dirujuk jika migren terus berlanjut dan tidak 
+
+hilang dengan  pengobatan analgesik non-spesifik. Pasien dirujuk 
+ke layanan sekunder (dokter spesialis saraf).  
+8.3 Vertigo(4A) 
+No. ICPC-2 : N17 Vertigo/dizziness  
+No. ICD-10 : R42 Dizziness  and giddiness  
+(Vertigo Vestibular/ Benign  Paroxismal  Positional  Vertigo  (BPPV)) 
+8.3.1 Pemeriksaan Penunjang 
+Pemeriksaan penunjang dilakukan sesuai dengan etiologi. 
+8.3.1 Kriteria Rujukan 
+ Vertigo vestibular tipe sentral harus segera dirujuk. 
+ Tidak terdapat perbaikan pada vertigo vestibular setelah 
+diterapi farmakologik dan non farmakologik.  
+8.4 Tetanus (4A) 
+ICD-10 : other tetanus 
+8.4.1 Kriteria Rujukan 
+ Bila tidak terjadi perbaikan  setelah penanganan pertama. 
+ Terjadi komplikasi, seperti distres sistem pernapasan. 
+ Rujukan ditujukan ke fasilitas pelayanan kesehatan 
+sekunder yang memiliki dokter spesialis neurologi. 
+8.5 Rabies (3B) 
+ICD-10 : A82.9 Rabies 
+Kriteria Rujukan 
+ Penderita rabies yang sudah menunjukkan gejala rabies. 
+ Dirujuk ke fasilitas pelayanan kesehatan  sekunder yang  
+memiliki dokter spesialis neurolog.  
+8.6 Malaria Serebral (3B) 
+No. ICPC-2 : A73 Malaria 
+No.ICD-10  : Plasmodium falciparum with cerebral complication  
+8.6.1 Pemeriksaan Penunjang 
+ Pemeriksaan apusan darah bisa ditemukan adanya Plasmodium  
+falciparum  aseksual  pada penderita yang mengalami penurunan 
+kesadaran 
+ Pemeriksaan darah rutin dan gula darah 
+8.6.2 Kriteria Rujukan: 
+Pasien dengan Malaria Serebral segera dirujuk ke RS  
+ 
+8.7 Epilepsi (3A) 
+No. ICPC-2 : N88 Epilepsy  
+
+No. ICD-10 : G40.9 Epilepsy,  unspecified  
+8.7.1 Pemeriksaan Penunjang 
+Dapat dilakukan di layanan sekunder yaitu EEG, 
+pemeriksaan pencitraan otak, pemeriksaan laboratorium lengkap 
+dan pemeriksaan kadar OAE.  
+8.7.2 Kriteria Rujukan 
+Setelah diagnosis epilepsi ditegakkan maka pasien segera 
+dirujuk ke pelayanan sekunder yang memiliki dokter spesialis 
+saraf. 
+8.8 Transient Ischemic Attack (TIA) (3B) 
+No. ICPC-2 : K89 Transient  cerebral  ischaemia  
+No.ICD-10 :G45.9 Transient  cerebral  ischaemic  attack,  unspecified  
+8.8.1 Pemeriksaan Penunjang  
+Pemeriksaan standar dilakukan di fasilitas pelayanan 
+kesehatan sekunder yaitu CT scan kepala (atau MRI), EKG 
+(elektrokardiografi), kadar gula darah, elektrolit serum, tes faal 
+ginjal, darah lengkap, faal hemostasis. 
+8.8.2 Kriteria Rujukan 
+Pasien segera dirujuk ke RS untuk penanganan lebih lanjut. 
+8.9 STROKE (3B) 
+No. ICPC-2 : K90 Stroke/cerebrovascular  accident  
+No. ICD-10 : I63.9 Cerebral infarction, unspecified  
+8.9.1 Pemeriksaan Penunjang: 
+Pemeriksaan pendukung yang diperlukan dalam 
+penatalaksanaan stroke akut di fasilitas pelayanan kesehatan 
+tingkat lanjut 
+a. Pemeriksaan standar: 
+1) CT scan kepala (atau MRI) 
+2) EKG (elektrokardiografi) 
+3) Kadar gula darah 
+4) Elektrolit serum 
+5) Tes faal ginjal 
+6) Darah lengkap 
+7) Faal hemostasis 
+b. Pemeriksaan lain (sesuai indikasi): 
+1) Foto toraks 
+2) Tes faal hati 
+3) Saturasi oksigen, analisis gas darah 
+
+4) Toksikologi 
+5) Kadar alkohol dalam darah 
+6) Pungsi lumbal (pada perdarahan subaraknoid) 
+7) TCD (transcranial Doppler)
+ 
+8) EEG (elektro-ensefalografi) 
+ 
+8.9.2 Kriteria Rujukan 
+Semua pasien stroke setelah ditegakkan diagnosis 
+secara klinis dan diberikan penanganan awal, segera 
+mungkin harus dirujuk ke fasilitas pelayanan kesehatan 
+sekunder yang memiliki dokter  spesialis saraf, terkait 
+dengan angka kecacatan dan kematian yang tinggi. 
+Dalam hal ini, perhatian terhadap therapeutic window 
+untuk penatalaksanaan stroke akut sangat diutamakan.  
+8.10 Bells’ Palsy (4A) 
+No. ICPC-2 : N91 Facial paralysis/Bells’ palsy 
+No. ICD-10 : G51.0 Bells’ palsy 
+8.10.1 Pemeriksaan Penunjang 
+Laboratorium darah: Darah lengkap, gula darah sewaktu, tes 
+faal ginjal (BUN/kreatinin serum)  
+8.10.2 Kriteria Rujukan 
+ Bila dicurigai kelainan lain (lihat diagnosis banding) 
+ Tidak menunjukkan perbaikan 
+ Terjadi kekambuhan atau komplikasi 
+8.11 Status Epileptikus (3B) 
+No. ICPC II : N88 Epilepsy 
+No. ICD X : G41.9 Status  epilepticus,  unspecified  
+8.11.1 Pemeriksaan Penunjang 
+Laboratorium: pemeriksaan gula darah sewaktu 
+8.11.2 Kriteria Rujukan 
+Semua pasien dengan status epileptikus setelah 
+ditegakkan diagnosis dan telah mendapatkan penanganan 
+awal segera dirujuk untuk: 
+ Mengatasi serangan 
+ Mencegah komplikasi 
+ Mengetahui etiologi 
+ Pengaturan obat 
+8.12 Delirium (3A) 
+No. ICPC II : P71 Organic psychosis other  
+No. ICD X : F05.9 Delirium, unspecified  
+ 
+
+8.12.1 Pemeriksaan penunjang 
+Tidak dilakukan pada fasilitas pelayanan kesehatan tingkat 
+pertama. Pemeriksaan yang dilakukan untuk delirium, 
+adalah: 
+a. Mini-mental  State  Examination  (MMSE). 
+b. Pemeriksaan laboratorium bertujuan untuk mencari 
+Diagnosis penyakit utama, yaitu:  
+Hemoglobin, hematokrit, leukosit, trombosit, gula darah, 
+elektrolit (terutama  natrium), SGOT, SGPT, ureum, 
+kreatinin, urinalisis, analisis gas darah, foto toraks, 
+elektrokardiografi, dan CT Scan  kepala, jika diperlukan.  
+8.12.2 Kriteria Rujukan 
+Bila gejala agitasi telah terkendali, pasien dapat segera 
+dirujuk ke fasilitas pelayanan rujukan sekunder untuk 
+memperbaiki penyakit utamanya. 
+ 
+8.13 Kejang Demam (4A) 
+No. ICPC-2 : N07 Convulsion/Seizure  
+No. ICD-10 : R56.0 Febrile convulsions  
+ 
+8.13.1 Pemeriksaan penunjang 
+Pemeriksaan penunjang lebih ditujukan untuk mencari 
+penyebab demam.  Pemeriksaan penunjang yang dapat 
+dilakukan : 
+ Pemeriksaan hematologi rutin dan urin rutin 
+ Pemeriksaan lain atas indikasi : glukosa, elektrolit, pungsi lumbal. 
+ 
+8.13.2 Kriteria Rujukan 
+ Apabila kejang tidak membaik setelah diberikan obat antikonvulsan 
+sampai lini ketiga (fenobarbital).  
+ Jika diperlukan pemeriksaan penunjang seperti EEG dan pencitraan 
+(lihat indikasi EEG dan pencitraan).  
+ 
+8.14 Tetanus Neonatorum (3B) 
+No. ICPC-2 : N72 Tetanus 
+No. ICD -10               : A33 Tetanus Neonatorum 
+ 
+ 
+8.14.1 Pemeriksaan Penunjang 
+
+Tidak ada pemeriksaan laboratorium yang spesifik untuk tetanus 
+neonatorum. Diagnosis utamanya ditegakkan dengan adanya gejala 
+klinis seperti trismus, disfagia, kekakuan otot ( muscular rigidity ). 
+9. Psikiatri 
+9.1 Gangguan Somatoform (4a) 
+No ICPC-2 : P75. Somatization  disorder  
+No ICD-10 : F45 Somatoform  disorders  
+9.1.1 Hasil Pemeriksaan Fisik dan Penunjang Sederhana (Objective) 
+Tidak ada pemeriksaan fisik dan pemeriksaan penunjang 
+spesifik yang  diperlukan untuk menegakkan diagnosis 
+gangguan somatoform. Pemeriksaan fisik dan penunjang 
+dilakukan untuk mengeksklusi kelainan organik yang dianggap 
+relevan dengan keluhan pasien. Pemeriksaan penunjang yang 
+terlalu berlebihan perlu dihindari agar tidak menambah 
+kekhawatiran pasien. 
+9.2 Demensia (3A) 
+No. ICPC-2 : P70 Dementia  
+No. ICD -10 : F03 Unspecified dementia 
+9.2.1 Pemeriksaan penunjang 
+Pemeriksaan laboratorium dilakukan jika ada kecurigaan adanya 
+kondisi medis yang menimbulkan dan memper berat gejala. Dapat 
+dilakukan Mini Mental State Examination (MMSE). 
+ 
+92.2 Kriteria Rujukan 
+a. Pasien dirujuk untuk konfirmasi diagnosis dan 
+penatalaksanaan lanjutan. 
+b. Apabila pasien menunjukkan gejala agresifitas dan 
+membahayakan dirinya atau orang lain.  
+9.3 Insomnia (4A) 
+ 
+No. ICPC-2  :P06 sleep disturbance 
+ 
+   No. ICD -10  :F51 insomnia non organik pada psikiatri  
+ 
+ 
+9.2.1 Kriteria Rujukan 
+
+ Apabila setelah 2 minggu pengobatan tidak menunjukkan perbaikan, 
+atau apabila terjadi perburukan walaupun belum sampai 2 
+minggu,
+ 
+ pasien dirujuk kefasilitas kesehatan sekunder yang memiliki dokter 
+spesialis kedokteran jiwa.  
+ 
+9.4 Gangguan Campuran Anxietas Dan Depresi (3A) 
+No. ICPC-2 : P74Anxiety  Disorder  (anxiety  state) 
+No. ICD-10 : F41.2 Mixed Anxiety  and Depression  Disorder 
+9.4.1 Kriteria Rujukan 
+Pasien dapat dirujuk setelah didiagnosis mengalami gangguan 
+ini, terutama apabila gejala progresif dan makin bertambah 
+berat yang menunjukkan gejala depresi seperti pasien menolak 
+makan, tidak mau merawat diri, ada ide/tindakan bunuh diri; 
+atau jika tidak ada perbaikan yang signifikan dalam 2 -3 bulan 
+terapi. 
+9.5 Gangguan Psikotik (3A) 
+No. ICPC-2 : P98 Psychosis  NOS/other  
+No. ICD-10 PC : F20 Chronic  Psychotic  Disorder  
+9.5.1 Pemeriksaan Penunjang 
+ Dilakukan jika dicurigai adanya penyakit fisik yang menyertai untuk 
+menyingkirkan diagnosis banding gangguan mental organik. 
+ Apabila ada kesulitan dalam merujuk ke fasilitas pelayanan kesehatan 
+tingkat lanjut maka pada fasilitas pelayanan  kesehatan tingkat pertama 
+yang mampu perlu dilakukan pemeriksaan   penunjang  yang  sesuai  
+seperti:  darah  perife
+lengkap, elektrolit, gula darah, fungsi hati, fungsi ginjal, serta 
+radiologi dan EKG. 
+9.5.2 Kriteria Rujukan 
+ Pada kasus baru dapat dirujuk untuk konfirmasi diagnostik ke 
+fasyankes sekunder yang memiliki pelayanan kesehatan jiwa setelah 
+dilakukan penatalaksanaan awal.  
+ Kondisi gaduh gelisah yang membutu hkan perawatan inap karena 
+berpotensi membahayakan diri atau orang lain segera dirujuk setelah 
+penatalaksanaan awal. 
+ 
+10 Respirasi 
+10.1 Influenza (4A) 
+No. ICPC-2 : R80 Influenza 
+
+No. ICD-10 : J11 Influenza, virus not identified  
+ 
+10.1.1 Rujukan 
+Bila didapatkan tanda-tanda pneumonia (panas tidak 
+turun 5 hari disertai batuk purulen dan sesak napas)  
+10.2 Faringitis  Akut (4A) 
+ICD-10 : J02.9 Acute pharyngitis,  unspecified  
+10.2.1 Pemeriksaan Penunjang 
+ Pemeriksaan darah lengkap. 
+ Pemeriksaan mikroskopik dengan pewarnaan Gram. 
+ Pada dugaan adanya infeksi jamur, dapat dilakukan dengan 
+pemeriksaan mikroskopik swab mukosa faring dengan 
+pewarnaan KOH. 
+ 
+10.2.2 Kriteria Rujukan 
+ Faringitis luetika 
+ Bila terjadi komplikasi 
+ 
+10.3 Laringitis Akut (4A) 
+No. ICPC-2 : R77. Laryngitis/tracheitis  acute 
+No. ICD-10 : J04.0 Acute laryngitis  
+10.3.1 Pemeriksaan Penunjang (bila diperlukan) 
+ Foto rontgen soft tissue leher AP lateral: bisa tampak pembengkakan 
+jaringan subglotis (Steeple sign ). Tanda ini ditemukan pada 50% 
+kasus. 
+ Foto toraks AP. 
+ Pemeriksaan laboratorium darah lengkap. 
+ 
+10.3.2 Kriteria Rujukan 
+Indikasi rawat rumah sakit apabila: 
+ Terdapat tanda sumbatan jalan nafas atas. 
+ Usia penderita dibawah 3 tahun. 
+ Tampak toksik, sianosis, dehidrasi atau exhausted.  
+ Ada kecurigaan tumor laring. 
+10.4 Tonsilitis Akut (4A) 
+No. ICPC-2 : R76. Tonsillitis  acut
+No. ICD-10 : J03. Acute tonsillitis  
+J35. Chronic  tonsilitis 
+10.4.1 Pemeriksaan Penunjang: bila  diperlukan 
+a. Darah lengkap 
+b. Swab tonsil untuk pemeriksaan mikroskop dengan 
+pewarnaan Gram 
+
+10.4.2 Kriteria Rujukan 
+Segera rujuk jika terjadi: 
+ Komplikasi tonsilitis akut: abses peritonsiler, septikemia, 
+meningitis, glomerulonephritis, demam rematik akut.  
+ Adanya indikasi tonsilektomi. 
+ Pasien dengan tonsilitis difteri. 
+ 
+10.5 Bronkitis Akut (4A) 
+No. ICPC II  : R78 Acute bronckitis /bronchiolitis  
+ No. ICD X : J20.9 Acute bronchitis, unspecified  
+ 
+  10.5.1 Pemeriksaan Penunjang 
+a. Pemeriksaan sputum dengan pengecatan Gram akan 
+banyak didapat leukosit PMN dan mungkin pula bakteri.  
+b. Foto thoraks pada bronkitis kronis memperlihatkan 
+tubular shadow berupa bayangan garis -garis yang 
+paralel keluar dari hilus menuju apex paru dan corakan 
+paru yang bertambah. 
+c. Tes fungsi paru dapat memperlihatkan obstruksi jala n 
+napas yang reversibel dengan menggunakan 
+bronkodilator. 
+ 
+10.5.2 Kriteria Rujukan 
+Pada pasien dengan keadaan umum buruk, perlu 
+dirujuk ke rumah sakit yang memadai untuk monitor 
+secara intensif dan konsultasi ke spesialis terkait.  
+ 
+10.6 Asma Bronkial (Asma Stabil) (4A) 
+No. ICPC-2 : R96 Asthma 
+No. ICD-10 : J45 Asthma 
+ 
+10.6.1 Pemeriksaan Penunjang 
+1) Arus Puncak Ekspirasi (APE) menggunakan Peak Flowmeter  
+2) Pemeriksaan darah (eosinofil dalam darah)  
+10.6.2 Kriteria rujukan 
+1) Bila sering terjadi eksaserbasi. 
+2) Pada serangan asma akut sedang dan berat. 
+3) Asma dengan komplikasi. 
+Persiapan dalam melakukan rujukan bagi pasien asma, yaitu:
+
+ 
+1) Terdapat oksigen. 
+2) Pemberian steroid sistemik injeksi atau inhalasi disamping 
+pemberian bronkodilator kerja cepat inhalasi. 
+3) Pasien harus didampingi oleh dokter/tenaga kesehatan 
+terlatih selama perjalanan menuju ke  pelayanan sekunder. 
+ 
+10.6 Asma Pada Anak (4A)  
+ 
+10.6.1 Pemeriksaan Penunjang 
+Arus puncak ekspirasi (APE) dengan peak flow meter. Metode 
+yang dianggap merupakan cara mengukur nilai diurnal APE 
+terbaik adalah pengukuran selama paling sedikit 1 minggu dan 
+hasilnya dinyatakan sebagai persen nilai terbaik dari selisih 
+nilai APE pagi hari terendah dengan nilai APE malam hari 
+tertinggi. Jika didapatkan variabi litas APE diurnal > 20% 
+(petanda adanya perburukan asma) maka diagnosis asma perlu 
+dipertimbangkan. 
+ 
+10.6.2 Kriteria Rujukan 
+1) Asma eksaserbasi sedang-berat 
+2) Asma tidak terkontrol 
+3) Asma mengancam jiwa 
+4) Asma Persisten 
+ 
+10.7 Status Asmatikus (Asma Akut Berat)  (3B) 
+No. ICPC-2 : R03. Wheezing  
+No. ICD-10 : J45.902 Unspecified asthma with status  
+ 10.7.1PemeriksaanPenunjang  
+ Pada serangan asma, APE sebaiknya diperiksa sebelum 
+pengobatan, tanpa menunda pemberian pengobatan. 
+Pemeriksaan ini dilakukan jika alat tersedia. 
+ Saturasi oksigen dengan pulse oxymetry  dapat dilakukan bila  alat 
+tersedia. 
+ Pemeriksaan analisis gas darah dilakukan jika fasilitas tersedia. 
+Penegakan Diagnostik (Assessment)  
+10.7.2 Kriteria Rujukan 
+ Tidak respons dengan pengobatan, ditandai dengan: 
+ Tidak terjadi perbaikan klinis 
+ Bila APE sebelum pengobatan awal < 25% nilai terbaik/  prediksi; 
+atau APE pasca tatalaksana < 40% nilai terbaik/ prediksi. 
+
+ Serangan akut yang mengancam jiwa 
+ Tanda dan gejala tidak jelas (atipik), atau masalah dalam 
+diagnosis banding, atau komplikasi atau penyakit penyerta 
+(komorbid); seperti sinusitis, polip hidung, aspergilosis (ABPA), 
+rinitis berat, disfungsi pita suara, refluks gastroesofagus dan 
+PPOK. 
+ Dibutuhkan pemeriksaan/ uji lainnya di luar pemeriksaan 
+standar, seperti uji kulit (uji alergi), pemeriksaan faal paru 
+lengkap, uji provokasi bronkus, uji latih (kardiopulmonary exercise 
+test), bronkoskopi dan sebagainya.  
+ 
+10.8 Pneumonia Aspirasi (3B) 
+No. ICPC-2: R99 Respiratory  disease  other 
+No. ICD-10: J69.0 Pneumonitis  due to food and vomit 
+ 
+10.8.1 Pemeriksaan Penunjang 
+ Foto toraks 
+ Pemeriksaan laboratorium darah lengkap 
+ 
+10.8.2 Kriteria Rujukan 
+        Penilaian status keparahan serupa dengan pneumonia biasa. 
+ 
+10.9 Pneumonia,  Bronkopneumonia (4A) 
+No. ICPC-2 : R81 Pneumonia 
+No. ICD-10 : J18.0 Bronchopneumonia, unspecified 
+J18.9 Pneumonia, unspecified  
+10.9.1 Pemeriksaan Penunjang 
+1) Pewarnaan gram 
+2) Pemeriksaan lekosit 
+3) Pemeriksaan foto toraks jika fasilitas tersedia 
+4) Kultur sputum jika fasilitas tersedia 
+5) Kultur darah jika fasilitas tersedia 
+ 
+10.9.2 Kriteria Rujukan 
+1) Kriteria CURB 
+(Conciousness , kadar Ureum, Respiratory rate >30 x/menit, 
+tekanan darah: sistolik<90 mmHg dan diastolik <60 mmHg; 
+masing masing bila ada kelainan bernilai 1). 
+Dirujuk bila total nilai 2. 
+2) Kriteria PORT (patient  outcome  research  team) 
+
+10.10 Bronkopneumonia  pada Pasien Anak (A4) 
+10.10.1 Kriteria Rujukan 
+1) Pneumonia berat 
+2) Pneumonia rawat inap 
+10.11 PNEUMOTORAKS (4A)  
+No. ICPC-2 : R99 Respiratory Disease Other  
+No. ICD-10 : J93.9 Respiratory Disease other  
+10.11.1 Pemeriksaan Penunjang: 
+a. Foto toraks, didapatkan garis penguncupan paru yang 
+sangat halus ( pleural line ), dan gambaran avaskuler di sisi 
+yang sakit. Bila disertai darah atau cairan lainnya, akan 
+tampak garis mendatar yang merupakan batas udara dan 
+cairan (air fluid level). 
+b. Pulse oxymetry . Pemeriksaan ini tidak untuk menegakkan 
+diagnosis, namun untuk menilai apakah telah terjadi gagal  
+napas. 
+10.11.2 Kriteria Rujukan 
+ Segera rujuk pasien yang terdiagnosis
+ pneumotoraks, setelah dilakukan penanggulangan awal.  
+ 
+10.12 PPOK (Penyakit Paru Obstruktif Kronis) (3B) 
+No. ICPC-2 : R95 Chronic  Obstructive  Pulmonary  Diseases  
+No. ICD-10 : J44.9 Chronic Obstructive Pulmonary Diseasesm 
+unspecified  
+10.12.1 Pemeriksaan Penunjang 
+Pemeriksaan penunjang yang dapat dilakukan 
+adalah uji jalan 6  menit yang dimodifikasi. Untuk di 
+Puskesmas dengan sarana  terbatas, evaluasi yang 
+dapat digunakan adalah keluhan lelah yang timbul 
+atau bertambah sesak.  
+Pemeriksaan yang dapat dilakukan bila fasilitas tersedia: 
+a. Spirometri 
+b. Peak flow meter  (arus puncak respirasi) 
+c. Pulse oxymetry  
+d. Analisis gas darah 
+e. Foto toraks 
+f. Pemeriksaan darah rutin (Hb, Ht, leukosit, trombosit) 
+10.12.2 Kriteria Rujukan: 
+
+a. Untuk memastikan diagnosis dan menentukan derajat PPOK 
+b. PPOK eksaserbasi sedang - berat 
+c. Rujukan penatalaksanaan jangka panjang 
+10.13 Epistaksis (4A)  
+ No. ICPC-2 : R06. Nose bleed/epistaxis  
+ No. ICD-10 : R04.0 Epistaxis 
+ 
+10.13.1 Pemeriksaan 
+Penunjang Bila 
+diperlukan: 
+a. Darah perifer lengkap 
+b. Skrining terhadap koagulopati (bleeding  time, clotting  time) 
+ 
+10.13.2 Kriteria Rujukan 
+a. Bila perlu mencari sumber perdarahan dengan modalitas yang 
+tidak tersedia di layanan Tingkat Pertama, misalnya naso - 
+endoskopi. 
+b. Pasien dengan epistaksis yang curiga akibat tumor di rongga 
+hidung atau nasofaring. 
+Epistaksis yang terus berulang atau masif 
+ 
+ 
+ 
+10.14 Benda Asing Di Hidung (4A) 
+No. ICPC-2 : R87. Foreign  body nose/larynx/bronch  
+No. ICD-10 : T17.1 Foreign  body  in nostril 
+10.14.1 Pemeriksaan Penunjang: 
+Foto Rontgen kranium (Schedel) posisi AP dan lateral, bila 
+diperlukan dan fasilitas tersedia.  
+10.14.2 Kriteria Rujukan 
+a. Pengeluaran benda asing tidak berhasil karena 
+perlekatan atau posisi benda asing sulit dilihat.  
+b. Pasien tidak kooperatif. 
+ 
+10.15 Furunkel Pada Hidung (4A) 
+No. ICPC-2 : R73. Boil/abscess  nose 
+No. ICD-10 : J34.0 Abscess,  furuncle  and carbuncle  of nose 
+10.16 Rinitis Vasomotor (4A) 
+No. ICPC-2 : R97 Allergic  rhinitis 
+
+No. ICD-10 : J30.0 Vasomotor  rhinitis 
+ 
+10.16.1 Pemeriksaan Penunjang 
+ Pemeriksaan laboratorium dilakukanuntuk menyingkirkan 
+kemungkinan rinitis alergi. Pemeriksaan dilakukan bila
+diperlukan dan fasilitas tersedia di layanan Tingkat Pertama, 
+yaitu: 
+a. Kadar eosinofil pada darah tepi atau sekret hidung 
+b. Tes cukit kulit (skin prick test) 
+c. Kadar IgE spesifik 
+ 
+10.16.2 Kriteria Rujukan  
+Jika diperlukan tindakan operatif Prognosis 
+Ad vitam : Bonam 
+Ad functionam  : Bonam  
+Ad sanationam  : Bonam 
+ 
+10.17 Rinitis Alergi (4A) 
+No. ICPC-2 : R97 Allergic  rhinitis 
+No. ICD-10 : J30.4 Allergic  rhinitis,  unspecified  
+ 
+10.17.1 Pemeriksaan Penunjang 
+ Bila diperlukan dan dapat dilakukan di layanan Tingkat 
+Pertama. 
+ Hitung eosinofil dalam darah tepi dan sekret hidung. 
+ Pemeriksaan Ig E total serum 
+ 
+        10.17.2 Pemeriksaan penunjang lanjutan Bila diperlukan, dilakukan:  
+ Uji kulit atau Prick Test, digunakan untuk menentukan 
+alergen penyebab rinitis alergi pada pasien.  
+ Pemeriksaan radiologi dengan foto sinus paranasal. 
+ 
+ 
+10.17.3Kriteria Rujukan 
+ Bila perlu dilakukan Prick Test untuk mengetahui jenis alergen. 
+ 
+ Bila perlu dilakukan tindakan operatif. 
+ 
+
+10.18 Sinusitis (Rinosinusitis) (4A,3B) 
+No ICPC-2 : R75. Sinusitis  acute / chronic 
+No ICD-10 : J01. Acute sinusitis 
+J32. Chronic sinusitis  
+ 
+10.18.1 Pemeriksaan penunjang Dianjurkan, bila tidak sembuh (foto 
+Rontgen) setelah 2 minggu terapi  
+10.18.2 Kriteria Rujukan 
+Pada kasus RSA, rujukan segera ke spesialis THT dilakukan bila: 
+ 
+ 
+a. Terdapat gejala dan tanda komplikasi, di antaranya: Edema 
+/ eritema periorbital, perubahan posisi bola mata, Diplopia, 
+Oftalmoplegia, penurunan visus, sakit kepala yang berat, 
+pembengkakan area frontal, tanda -tanda iritasi meningeal, 
+kelainan neurologis fokal.  
+b. Bila tidak terjadi perbaikan pasca t erapi adekuat setelah 10 
+hari (RSA viral), 14 hari (RSA pasca viral), dan 48 jam (RSA 
+bakterial). 
+11.KULIT 
+ 
+11.1 MILIARIA (4A) 
+No ICPC-2  : S92 Sweat gland disease 
+ 
+No ICD-10 : L74.3 Miliaria, unspecified  
+ 
+ 
+ 
+11.2 Veruka Vulgaris (4A) 
+No. ICPC-2 : S03Warts 
+No. ICD-10 : B07 Viral warts 
+11.2.1 Kriteria Rujukan 
+Rujukan sebaiknya dilakukan apabila: 
+a. Diagnosis belum dapat ditegakkan. 
+b. Tindakan memerlukan anestesi/sedasi. 
+ 
+11.3 Herpes Zoster tanpa komplikasi (4A) 
+No. ICPC-2  : S70 Herpes Zoster 
+No. ICD-10 : B02.9 Zoster  without  complication  
+
+ 
+11.3.1 Pemeriksaan Penunjang 
+Pada umumnya tidak diperlukan pemeriksaan penunjang. 
+ 
+ 
+11.3.2 Kriteria Rujukan Pasien dirujuk apabila:  
+ Penyakit tidak sembuh pada 7-10 hari setelah terapi. 
+ Terjadi pada pasien bayi, anak  dan geriatri (imunokompromais). 
+ Terjadi komplikasi. 
+ Terdapat penyakit penyerta yang menggunakan multifarmaka. 
+ 
+11.4 Herpes Simpleks (4A) 
+No. ICPC-2 : S71   Herpes Simplex 
+No. ICD-10 : B00.9 Herpesviral  infection,  unspecified  
+ 
+11.4.1 KriteriaRujukan  
+ Penyakit tidak sembuh pada 7-10 hari setelah terapi. 
+ Terjadi pada pasien bayi dan geriatrik (imunokompromais). 
+ Terjadi komplikasi. 
+ Terdapat penyakit penyerta yang menggunakan multifarmaka 
+11.5 Moluskum  Kontagiosum(4A) 
+No. ICPC-2 : S95 Molluscum  contagiosum  
+No. ICD-10 : B08.1 Molluscum  contagiosum  
+11.5.1 Pemeriksaan Penunjang 
+Bila diperlukan, melakukan tindakan enukleasi pada papul untuk 
+menemukan badan moluskum.  
+11.5.2 Kriteria Rujukan 
+a. Tidak ditemukan badan moluskum. 
+b. Terdapat penyakit komorbiditas yang terkait dengan kelainan 
+hematologi. 
+c. Pasien HIV/AIDS. 
+ 
+11.6 Reaksi Gigitan Serangga(4A) 
+No. ICPC-2 : S12 Insect bite/sting  
+No. ICD-10 : T63.4 Venom  of other arthropods  
+ 
+11.6.1 Kriteria rujukan 
+Jika kondisi memburuk, yaitu dengan makin 
+bertambahnya patch eritema, timbul bula, atau disertai 
+gejala sistemik atau komplikasi.  
+
+ 
+11.7 Skabies(4A) 
+ 
+No. ICPC-2 : S72 Scabies/other  acariasis 
+No. ICD-10 : B86 Scabies 
+ 
+ 
+11.7.1 Pemeriksaan Penunjang 
+Pemeriksaan mikroskopis dari kerokan kulit untuk 
+menemukan tungau. 
+ 
+11.7.2 Kriteria Rujukan 
+Pasien skabies dirujuk apabila keluhan masih dirasakan 
+setelah 1 bulan paska terapi.  
+11.8 Pedikulosis  Kapitis(4A) 
+No. ICPC-2 : S73 Pediculosis/skin  infestation  other 
+No. ICD-10 : B85.0 Pediculosis due to Pediculus humanus 
+capitis 
+ 
+11.8.1 Kriteria Rujukan 
+Apabila terjadi infestasi kronis dan tidak sensitif terhadap terapi  
+yang diberikan. 
+ 
+11.9 Pedikulosis  Pubis(4A) 
+No. ICPC-2 : S 73 Pediculosis/skin  infestation  other 
+No.ICD-10 : B 85.3 Pthiriasis 
+ 
+11.9.1 Pemeriksaan Penunjang 
+Mencari telur atau bentuk dewasa P. pubis 
+ 
+11.10 Dermatofitosis(4A) 
+No. ICPC-2 : S74 Dermatophytosis  
+No. ICD-10 : B35 Dermatophytosis  
+B35.0 Tinea barbae and tinea capitis 
+B35.1 Tinea unguium 
+B35.2 Tinea manuum 
+
+B35.3 Tinea pedis 
+B35.4 Tinea corporis 
+B35.5 Tinea imbricate 
+B35.6 Tinea cruris 
+B35.8 Other dermatophytoses 
+11.10.1 Pemeriksaan Penunjang 
+Bila diperlukan, dapat dilakukan pemeriksaan mikroskopis 
+dengan KOH, akan ditemukan hifa panjang dan artrospora.  
+ 
+11.10.2 Kriteria rujukan Pasien dirujuk apabila:  
+ Penyakit tidak sembuh dalam 10-14 hari setelah terapi. 
+ Terdapat imunodefisiensi. 
+ Terdapat penyakit penyerta yang menggunakan multifarmaka. 
+ 
+11.11 Pitiriasis Versikolor/ Tinea Versikolor(4A) 
+ No. ICPC-2 : S76 Skin infection  other 
+No. ICD-10 : B36.0 Pityriasis versicolor 
+ 
+11.11.1 Pemeriksaan Penunjang 
+a. Pemeriksaan lampu Wood menampakkan pendaran 
+(fluoresensi) kuning keemasan pada lesi yang bersisik.  
+b. Pemeriksaan mikroskopis sediaan kerokan skuama lesi 
+dengan KOH. Pemeriksaan ini akan tampak campuran hifa 
+pendek dan spora -spora bulat yang dapat berkelompok 
+(spaghetti and meatball appearance ). 
+11.11.2 Kriteria Rujukan 
+Sebagian besar kasus tidak memerlukan rujukan. 
+11.12 Pioderma(4A) 
+No. ICPC-2 : S84  Impetigo 
+S76 Skin infection  other  
+No. ICD-10 : L01  Impetigo  
+L02  Cutaneous  abscess,  furuncle  and carbuncle  
+L08.0 Pyoderma  
+ 
+11.12.1 Pemeriksaan Penunjang 
+a. Pemeriksaan dari apusan cairan sekret dari dasar lesi 
+dengan pewarnaan Gram  
+b. Pemeriksaan darah rutin kadang-kadang ditemukan 
+leukositosis. 
+
+11.12.2 Kriteria Rujukan 
+Pasien dirujuk apabila terjadi: 
+a. Komplikasi mulai dari selulitis. 
+b. Tidak sembuh dengan pengobatan selama 5-7 hari. 
+c. Terdapat penyakit sistemik (gangguan metabolik endokrin 
+dan imunodefisiensi). 
+11.13 Erisipelas(4A) 
+ No. ICPC-2: S 76Skin infection  order 
+  No. ICD-10 : A 46 Erysipelas 
+11.13.1 Pemeriksaan Penunjang 
+Pemeriksaan darah didapatkan leukositosis 
+11.13.2 Kriteria Rujukan 
+Jika terjadi komplikasi 
+11.14 Dermatitis Seboroik(4A) 
+No. ICPC-2 : S86 Dermatitis seborrhoeic  
+No. ICD-10 : L21 Seborrhoeic  dermatitis  
+11.14.1 Kriteria Rujukan 
+Pasien dirujuk apabila tidak ada perbaikan dengan 
+pengobatan standar. 
+11.15 Dermatitis Atopik(4A) 
+No. ICPC-2 : S87 Dermatitis/atopic  eczema  
+No. ICD-10 : L20 Atopic  dermatitis  
+11.15.1 Pemeriksaan Penunjang 
+Pemeriksaan IgE serum (bila diperlukan dan dapat 
+dilakukan di fasilitas pelayanan Tingkat Pertama)  
+11.15.2 Pemeriksaan Penunjang Lanjutan (bila diperlukan) 
+Pemeriksaan untuk menegakkan atopi, misalnya skin prick 
+test/tes uji tusuk pada kasus dewasa.  
+11.15.3 Kriteria Rujukan 
+a. Dermatitis atopik luas dan berat 
+b. Dermatitis atopik rekalsitran atau dependent steroid 
+c. Bila diperlukan skin prick test/tes uji tusuk 
+d. Bila gejala tidak membaik dengan pengobatan standar 
+selama 4 minggu 
+e. Bila kelainan rekalsitran atau meluas sampai eritroderma 
+11.16 Dermatitis Numularis(4A) 
+No. ICPC-2 : S87 Dermatitis/atopic  eczema  
+No. ICD-10 : L20.8 Other atopic dermatitis  
+
+11.16.1 Pemeriksaan Penunjang 
+Tidak diperlukan, karena manifestasi klinis jelas dan klasik. 
+11.16.2 Kriteria Rujukan 
+a. Apabila kelainan tidak membaik dengan pengobatan 
+topikal standar. 
+b. Apabila diduga terdapat faktor penyulit lain, misalnya 
+fokus infeksi pada organ lain, maka konsultasi danatau 
+disertai rujukan kepada dokter spesialis terkait (contoh: gigi 
+mulut, THT, obgyn, dan  lain-lain) untuk 
+penatalaksanaan fokus infeksi tersebut. 
+11.17 Liken Simpleks Kronik (Neurodermatitis Sirkumkripta) (3A) 
+No. ICPC-2 : S87 Dermatitis /atopic eczema  
+No. ICD-10 : L28.0 Lichen simplex chronicus  
+11.17.1 Kriteria Rujukan 
+Rujukan dilakukan dengan tujuan untuk mengatasi 
+penyebab lain yang mendasari penyakit dengan 
+berkonsultasi kepada psikiatri atau dokter spesialis kulit.  
+11.18 Dermatitis Kontak Alergik(3A) 
+No. ICPC-2 : S88 Dermatitis contact/allergic  
+No. ICD-10 : L23 Allergic contact dermatitis  
+11.18 Kriteria rujukan 
+a. Apabila dibutuhkan, dapat dilakukan patch test. 
+b. Apabila kelainan tidak membaik dalam 4 minggu setelah 
+pengobatan standar dan sudah menghindari kontak. 
+11.19 Dermatitis Kontak Iritan(4A) 
+No. ICPC-2 : S88 Dermatitis contact/allergic  
+No. ICD-10 : L24 Irritant contact dermatitis  
+11.19.1 Kriteria Rujukan 
+a. Apabila dibutuhkan, dapat dilakukan patch test 
+b. Apabila kelainan tidak membaik dalam 4 minggu 
+pengobatan standar dan sudah menghindari kontak.  
+11.20 Napkin  Eczema  (Dermatitis Popok)(4A) 
+No. ICPC-2 : S89 Diaper  rash 
+No. ICD-10 : L22 Diaper  (napkin)  dermatitis  
+11.20.1 Pemeriksaan Penunjang 
+Bila diduga terinfeksi jamur kandida, perlu dilakukan 
+pemeriksaan KOH atau Gram dari kelainan kulit yang basah.  
+
+11.20.2 Kriteria Rujukan 
+Bila keluhan tidak membaik setelah pengobatan 
+standarselama 2 minggu. 
+ 
+11.21 Dermatitis Perioral(4A) 
+ No. ICPC-2 : S99 Skin disease other 
+No. ICD-10 : L71.0 Perioral dermatitis 
+11.21.1 Pemeriksaan Penunjang Lanjutan 
+ 
+ 
+Pada pasien yang menderita dermatitis perioral dalam 
+waktu lama, pemeriksaan mikroskopis lesi dapat 
+disarankan untuk mengetahui apakah ada infeksi 
+bakteri, jamur atau adanya Demodex  folliculorum . 
+11.21.2 Kriteria rujukan 
+Pasien dirujuk apabila memerlukan pemeriksaan 
+mikroskopik atau pada pasien dengan gambaran klinis 
+yang tidak biasa dan perjalanan penyakit yang lama.  
+ 
+11.22 Pitiriasis Rosea(4A) 
+No. ICPC-2 : S90 Pityriasis  rosea 
+No. ICD-10 : L42 Pityriasis  rosea 
+ 
+11.22.1 Pemeriksaan Penunjang 
+Bila diperlukan, pemeriksaan mikroskopis KOH dilakukan untuk 
+menyingkirkan Tinea Korporis  
+ 
+11.23 Eritrasma(4A) 
+No. ICPC-2 : S76 Skin infection  other 
+No. ICD-10 : L08.1 Erythrasmay  
+11.23.1 Pemeriksaan Penunjang 
+1) Pemeriksaan dengan lampu Wood 
+2) Sediaan langsung kerokan kulit dengan pewarnaan 
+gram 
+11.24 Skrofuloderma(4A)  
+No. ICPC-2   : A 70 Tuberculosis 
+No. ICD-10   : A 18.4 Tuberculosis  of skin and subcutaneous  tissue 
+11.24.1 Pemeriksaan Penunjang 
+1) Pemeriksaan dahak 
+2) Pemeriksaan biakan Mycobacterium  tuberculosis  
+
+11.25 Hidradenitis  Supuratif (4A) 
+No. ICPC-2 : S92 Sweat gland disease 
+No. ICD-10 : L73.2 Hidradenitis suppurativa  
+11.25.1 Pemeriksaan Penunjang 
+Pemeriksaan darah lengkap 
+11.25.2 Kriteria Rujukan 
+Penyakit tidak sembuh dengan pengobatan oral atau lesi 
+kambuh setelah dilakukan insisi drainase.  
+11.26 Akne Vulgaris Ringan (4A) 
+No. ICPC-2 : S96  Acne 
+No. ICD-10 : L70.0 Acne vulgaris 
+11.26.1 Kriteria rujukan 
+Akne vulgaris sedang sampai berat. 
+11.27 Urtikaria Akut(4A) Kronis (3A)  
+No. ICPC-2 : S98 Urticaria 
+No. ICD-10 : L50 Urticaria 
+L50.9Urticaria, unspecified  
+11.27.1 Pemeriksaan Penunjang 
+ Pemeriksaan darah (eosinofil), urin dan feses rutin 
+(memastikan adanya fokus infeksi tersembunyi).  
+ Uji gores (scratch  test) untuk melihat dermografisme. 
+ Tes eliminasi makanan dengan cara menghentikan semua 
+makanan yang dicurigai untuk beberapa waktu, lalu  
+mencobanya kembali satu per satu.  
+ Tes fisik: tes dengan es (ice cube test), tes dengan air hangat 
+11.27.2 Kriteria Rujukan 
+ Rujukan ke dokter spesialis bila ditemukan fokus infeksi. 
+ Jika urtikaria berlangsung kronik dan rekuren. 
+ Jika pengobatan first-line therapy  gagal. 
+ Jika kondisi memburuk, yang ditandai dengan makin 
+bertambahnya patch eritema, timbul bula, atau bahkan 
+disertai sesak. 
+11.28 Exanthematous  Drug Eruption (4A) 
+ICPC-2 : S07 Rash generalized  
+ICD-10 : L27.0 Generalized  skin eruption  due to drugs and 
+medicament  
+11.28.1 Pemeriksaan Fisik  
+
+Tanda patognomonis 
+ Erupsi makulopapular atau morbiliformis. 
+ Kelainan dapat simetris. 
+Tempat predileksi : tungkai, lipat paha, dan lipat ketiak.  
+ 
+11.28.2 Kriteria Rujukan 
+ Lesi luas, hampir di seluruh tubuh, termasuk mukosa, 
+dikhawatirkan akan berkembang menjadi Sindroma Steven 
+Johnson. 
+ Bila diperlukan untuk membuktikan jenis obat yang diduga 
+sebagai penyebab : 
+o Uji tempel tertutup, bila negatif lanjutan dengan 
+o Uji tusuk, bila negatif lanjutkan dengan 
+o Uji provokasi 
+ Bila tidak ada perbaikan setelah mendapatkan pengobatan 
+standar dan menghindari obat selama 7 hari  
+ Lesi meluas 
+11.29 Fixed Drug Eruption (4A) 
+No. ICPC-2 : A85 Adverse  effect medical  agent 
+No. ICD-10 : L27.0 Generalized  skin eruption  due to drugs and 
+medicaments  
+11.29.1 Pemeriksaan Fisik 
+ Tanda patognomonis  
+Lesi khas: vesikel,bercak eritema, lesi target berbentuk bulat 
+lonjong atau numular, kadang-kadang disertai erosi, bercak 
+hiperpigmentasi dengan kemerahan di tepinya, terutama pada lesi 
+berulang 
+tempat predileksi: sekitar mulut, daerah bibir, daerah penis atau 
+vulva.
+11.29.2 Kriteria Rujukan 
+ Lesi luas, hampir di seluruh tubuh, termasuk mukosa 
+dan dikhawatirkan akan berkembang menjadi 
+Sindroma Steven Johnson. 
+ Bila diperlukan untuk membuktikan jenis obat yang 
+diduga sebagai penyebab:  
+o Uji tempel tertutup, bila negatif lanjutkan dengan 
+o Uji tusuk, bila negatif lanjutkan dengan 
+o Uji provokasi. 
+ Bila tidak ada perbaikan setelah mendapatkan 
+
+pengobatan standar selama 7 hari dan menghindari 
+obat. 
+ Lesi meluas. 
+11.30 Cutaneus Larva Migrans(4A) 
+No. ICPC-2 : D96 Worms/other parasites 
+No. ICD-10 :  B76.9 Hookworm  disease,  unspecified  
+11.30.1 Pemeriksaan Fisik Patognomonis 
+Lesi awal berupa papul eritema yang menjalar dan tersusun 
+linear atau berkelok -kelok meyerupai benang dengan 
+kecepatan 2 cm per hari. 
+11.30.2 Kriteria Rujukan 
+Pasien dirujuk apabila dalam waktu 8 minggu tidak membaik 
+dengan terapi. 
+  11.31 Luka Bakar Derajat I Dan II (4A) 
+ICPC-2  : S14burn/scald  
+ICD-10  : T30 burn and corrosion,  body region  unspecified  
+ T31 burns classified  according  to extent of  body surface  involved  
+T32 corrosions  classified  according  to extent  of body surface   involved 
+11.31.1 Klasifikasi Luka Bakar 
+ Kriteria berat ringannya luka bakar
+ dapat dipakai ketentuan berdasarkan American Burn 
+Association :  
+a. Luka Bakar Ringan 
+1) Luka bakar derajat II < 15% 
+2) Luka bakar derajat II < 10% pada anak-anak 
+3) Luka bakar derajat III < 2% 
+b. Luka Bakar Sedang 
+1) Luka bakar derajat II 15-25% pada orang dewasa 
+2) Luka bakar II 10-25% pada anak-anak 
+3) Luka bakar derajat III < 10% 
+c. Luka Bakar Berat 
+1) Luka bakar derajat II 25% atau lebih pada orang dewasa 
+2) Luka bakar derajat II 20% atau lebih pada anak-anak 
+3) Luka bakar derajat II 10% atau lebih 
+4) Luka bakar mengenai tangan, wajah, telinga, mata, kaki 
+dan genitalia/perinerium  
+5) Luka bakar dengan cedera inhalasi, disertai trauma lain. 
+
+ 
+11.31.2 Kriteria Rujukan 
+Rujukan dilakukan pada luka bakar sedang dan berat 
+ 
+11.32 Ulkus Pada Tungkai (4A) 
+No. ICPC-2 :  S97Chronic  Ulcer Skin 
+No. ICD-10 : I83.0 Varicose  veins of lower  extremities  with ulcer 
+L97 Ulcer of lower  limb, notelsewhere  classified  
+ 
+ 
+ 
+  11.32.1 Pem. Penunjang  
+ Pemeriksaan darah lengkap 
+ Urinalisa 
+ Pemeriksaan kadar gula dan kolesterol 
+ Biakan kuman 
+11.32.2 Kriteria Rujukan 
+Respon terhadap perawatan ulkus tungkai akan berbeda. Hal 
+ini terkait lamanya ulkus, luas dari ulkus dan penyebab  utama. 
+11.33 Sindrom Stevens-Johnson (3B) 
+No. ICPC-2 : S99 Skin disease other 
+No. ICD-10 : L51.1 Bullous erythema multiforme  
+11.33.1 Pemeriksaan Penunjang 
+Hasil pemeriksaan laboratorium tidak khas, dapat 
+dilakukan pemeriksaan darah perifer lengkap, yang 
+menunjukkan hasil leukositosis yang menunjukkan adanya 
+infeksi atau eosinofilia kemungkinan adanya faktor alergi.  
+11.33.2 Kriteria Rujukan 
+Berdasarkan skoring SCORTEN pasien dengan skor 3 
+atau lebih  harus dirujuk ke fasiltas pelayanan kesehatan 
+sekunder untuk mendapatkan perawatan intensif  
+12. Metabolik Endokrin Dan Nutrisi 
+12.1 Obesitas (4A) 
+ 
+No. ICPC-2 : T82 obesity,  T83 overweight 
+No. ICD-10 : E66.9 obesity unspecified  
+12.1.1 Pemeriksaan Penunjang 
+Untuk menentukan risiko dan komplikasi, yaitu pemeriksaan 
+kadar gula darah, profil lipid, dan asam urat.  
+
+12.1.2 Kriteria Rujukan 
+ Konsultasi pada dokter spesialis penyakit dalam bila pasien 
+merupakan obesitas dengan risiko tinggi dan risiko absolut  
+ Jika sudah dipercaya melakukan modifikasi gaya hidup (diet 
+yang telah diperbaiki, aktifitas fisik yang meningkat dan 
+perubahan perilaku) selama 3 bulan, dan tidak 
+memberikanrespon terhadap penurunan berat badan, maka 
+pasien dirujuk ke spesialis penyakit dalam  
+ 
+12.2 Tirotoksikosis(3B)  
+   ICD-10 : E05.9 Thyrotoxicosis, unspecified 
+12.2.1 Pemeriksaan Penunjang 
+ Darah rutin, SGOT, SGPT, gula darah sewaktu 
+ EKG 
+12.2.2 Kriteria Rujukan 
+ Pasien dirujuk untuk penegakan diagnosis dengan 
+pemeriksaan laboratorium ke layanan sekunder.  
+12.3 Diabetes Mellitus Tipe 2 (4A) 
+  ICPC-2 : T90 Diabetes  non-insulin  dependent  
+     ICD-10 : E11 Non-insulin -dependent  diabetes  mellitus 
+      12.3.1 Pemeriksaan Penunjang  
+ Gula Darah Puasa 
+ Gula Darah 2 jam Post Prandial 
+ Urinalisis 
+ 
+ 12.3.2 Kriteria Rujukan 
+ DM tipe 2 dengan komplikasi 
+ DM tipe 2 dengan kontrol gula buruk 
+ DM tipe 2 dengan infeksi berat 
+ 
+12.4 Hiperglikemia  Hiperosmolar Non Ketotik (3B) 
+No. ICPC-2 : A91 Abnormal  result  invetigation  NOS  
+No. ICD-10 : R73.9 Hyperglycaemia unspecified  
+12.4.1 Pemeriksaan Fisik  
+ Pasien apatis sampai koma 
+ Tanda-tanda dehidrasi berat seperti: turgor buruk, mukosa 
+bibir kering, mata cekung, perabaan ekstremitas yang 
+dingin, denyut nadi cepat dan lemah.  
+
+ Kelainan neurologis berupa kejang umum, lokal, maupun 
+mioklonik, dapat juga terjadi hemiparesis yang bersifa t 
+reversible dengan koreksi defisit cairan  
+ Hipotensi postural 
+ Tidak ada bau aseton yang tercium dari pernapasan 
+ Pernapasan Kussmaul (-) 
+ Pemeriksaan Penunjang 
+Pemeriksaaan gula darah 
+ 
+12.4.3 Kriteria Rujukan 
+Pasien harus dirujuk ke layanan sekunder (spesialis 
+penyakit dalam) setelah mendapat terapi rehidrasi cairan.  
+12.5 Hipoglikemia Ringan(4A) Berat(3B)  
+No. ICPC-2 : T87 hypoglycaemia  
+No. ICD-10 : E16.2 hypoglycaemia  unspecified  
+12.5.1Pemeriksaan Penunjang : Kadar glukosa darah sewaktu  
+12.5.2 Kriteria Rujukan 
+ Pasien hipoglikemia dengan penurunan kesadaran harus 
+dirujuk ke layanan sekunder (spesialis penyakit dalam) 
+setelah diberikan dekstrose 40% bolus dan infus dekstrose 
+10% dengan tetesan 6 jam per kolf.  
+ Bila hipoglikemi tidak teratasi setelah 2 jam tahap pertama 
+protokol penanganan 
+12.6 Hiperurisemia -Gout Arthritis (4A) 
+No. ICPC-2: T99 Endocrine/metabolic/nutritional  disease other T92 Gout
+No. ICD-10 :E79.0 Hyperuricemia without signs of inflammatory arthritis 
+and tophaceous disease M10 Gout 
+12.6.1 Pemeriksaan Penunjang 
+ 
+ X ray: Tampak pembengkakan asimetris pada sendi 
+dan kista subkortikal tanpa erosi  
+ Kadar asam urat dalam darah > 7 mg/dl. 
+12.6.2 Kriteria Rujukan 
+ Apabila pasien mengalami komplikasi atau 
+pasien memiliki penyakit komorbid  
+ Bila nyeri tidak teratasi 
+ 
+ 
+
+12.7 Lipidemia (4A) 
+ ICPC-2 : T93 Lipid disorder 
+ ICD-10 : E78.5 Hiperlipidemia  
+12.7.1 Pemeriksaan Penunjang  
+ Kadar kolesterol total 
+ Kolesterol LDL 
+ Kolesterol HDL 
+ Trigliserida plasma 
+12.7.2 Kriteria Rujukan 
+ Terdapat penyakit komorbid yang harus ditangani oleh spesialis. 
+ Terdapat salah satu dari faktor risiko PJK 
+ 
+12.8 Malnutrisi Energi Protein (MEP)(4A) 
+No. ICPC II : T91 Vitamin/nutritional  deficiency  
+No. ICD-10 Version 2010  : a. E40 Kwashiorkor  
+b. E 41 Nutritional  marasmus  
+c. E 42 Marasmic Kwashiorkor  
+d. E 44 protein  energy malnutrition  of 
+moderate and mild degree  
+e. E 44 1 Mild protein  calorie  malnutrition  
+f. E 44 0 Moderate  protein  calorie 
+malnutrition  
+12.8.1 Pemeriksaan Penunjang 
+a. Laboratorium rutin: gula arah, pemeriksaan darah 
+tepi, urinalisis, dan feces. 
+b. Pemeriksaan Laboratorium lain dibutuhkan apabila 
+dipertimbangkan adanya resiko refeeding syndrom 
+perlu 
+c. Skor TB dan Uji tuberkulin (jika tersedia) 
+ 
+12.8.2 Kriteria rujukan: 
+a. Semua kasus gizi buruk pada bayi usia < 6 
+bulan dan balita ≥ 6 bulan dengan Berat 
+Badan < 4 kg dirujuk ke FKRTL ditujukan 
+kepada Dokter Spesialis Anak sesuai 
+Pedoman Pencegahan dan Tata Laksana Gizi 
+Buruk pada Balita (Gambar 2).  
+b. Kasus gizi buruk dengan kom plikasi medis 
+(memerlukan rawat inap). 
+
+c. Semua kasus gizi kurang dengan red flags  dirujuk. 
+ 
+12.9 Failure To Thrive(3) 
+Failure to Thrive/Failure to Gain Weight/Weight Faltering/Slow Weight 
+Gain. 
+No. ICPC II : T10 Growth  delay 
+No. ICD-10 version 2010 : R 62.8 Other lack of expected  normal 
+physiological  development  
+12.9.1 Pemeriksaan Penunjang 
+Laboratorium : darah tepi, dan Urinalisis 
+ 
+12.9.2 Kriteria rujukan: 
+apabila terdapat red flags termasuk yang memerlukan Pangan 
+Olahan Untuk Keperluan Medis Khusus (PKMK) sesuai yang dengan 
+ketentuan peraturan perundang - undangan mengenai 
+penanggulangan masalah gizi bagi  anak akibat penyakit; 
+jika pemberian makan oral tidak memungkinkan, sehingga 
+diperlukan pemberian makanan dengan cara lain 
+(enteral/parenteral). 
+bila balita setelah penanganan selama 2 minggu tidak menunjukkan 
+perbaikan; dan 
+jika pada pemeriksaan juga ditemukan PB/U atau TB/U < - 2SD. 
+Balita harus dirujuk kepada Dokter Spesialis Anak yang kemudian  
+akan dilakukan tata laksana sesuai dengan ketentuan peraturan 
+perundang-undangan mengenai penanggulangan masalah gizi bagi 
+anak akibat penyakit. 
+12.10 STUNTING(2) 
+No. ICPC II : T10 Growth delay dan 
+T91 Vitamin/nutritional  deficiency  
+No. ICD-10 Version 2010  :  E45  Retarded   Development   Following  
+Protein -Energy Malnutrition . Include 
+Nutritional Short Stature/ Nutritional 
+Stunting/ Physical Retardation Due To 
+Malnutrition . 
+12.10.1 Pemeriksaan Penunjang 
+tidak perlu dilakukan pemeriksaan laboratorium dasar. 
+ 
+12.10.2 Kriteria rujukan: 
+
+Semua anak yang memenuhi kriteria PB/U atau TB/U < -2 SD tanpa 
+atau dengan penyakit penyerta harus dirujuk ke fasilitas pelayanan 
+Kesehatan rujukan tingkat lanjutan yang memiliki Dokter Spesialis 
+Anak untuk dicari penyebabnya ( red flags ) dan ditatalaksana segera 
+untuk menyelamatkan fungsi kognitifnya sesuai dengan ketentuan 
+peraturan perundang-undangan mengenai penanggulangan masalah 
+gizi bagi anak akibat penyakit dan standar antropometri anak. (lihat 
+alur penanganan kasus di Puskesmas (gambar 12.6).  
+apabila terdapat red flags terma suk yang memerlukan Pangan 
+Olahan Untuk Keperluan Medis Khusus (PKMK) sesuai yang dengan 
+ketentuan peraturan perundang - undangan mengenai 
+penanggulangan masalah gizi bagi  anak akibat penyakit; 
+jika pemberian makan oral tidak memungkinkan, sehingga 
+diperlukan pemberian makanan dengan cara lain 
+(enteral/parenteral). 
+ 
+13. Ginjal dan Saluran Kemih 
+13.1 Infeksi Saluran Kemih(4A) 
+No. ICPC-2 : U71  Cystitis/urinary  infection  others 
+No. ICD-10 : N39.0 Urinary  tract infection,  site not specified  
+13.1.1 Pemeriksaan Penunjang  
+ Darah perifer lengkap 
+ Urinalisis 
+ Ureum dan kreatinin 
+ Kadar gula darah 
+ Pemeriksaan Penunjang 
+ Darah perifer lengkap 
+ Urinalisis 
+ Ureum dan kreatinin 
+ Kadar gula darah 
+13.1.2 Pemeriksaan penunjang tambahan (di layanan sekunder) : 
+ Urine mikroskopik berupa peningkatan >10 3 bakteri per lapang 
+pandang 
+ Kultur urin (hanya diindikasikan untuk pasien yang memiliki 
+riwayat kekambuhan infeksi salurah kemih atau infeksi dengan 
+komplikasi). 
+13.1.3 Kriteria Rujukan 
+ Jika ditemukan komplikasi dari ISK maka dilakukan ke layanan 
+kesehatan sekunder 
+ Jika gejala menetap dan terdapat resistensi kuman, terapi 
+antibiotika diperpanjang berdasarkan antibiotika yang 
+
+sensitifdengan pemeriksaan kultur urin  
+13.2 Pielonefritis Tanpa Komplikasi(4A ) 
+No ICPC-2 : U70. Pyelonephritis  / pyelitis 
+ 
+No ICD-10    : N10. Acute tubulo -interstitial nephritis (applicable 
+to: acute pyelonephritis ) 
+13.2.1 Pemeriksaan Penunjang Sederhana 
+a. Urinalisis 
+Urin porsi tengah (mid-stream urine) diambil untuk dilakukan 
+pemeriksaan dip-stick dan mikroskopik. Temuan yang 
+mengarahkan kepada PNA adalah:  
+1) Piuria, Silinder leukosit, Hematuria, Bakteriuria bermakna,  
+b. Kultur urin dan tes sentifitas-resistensi antibiotik 
+c. Darah perifer dan hitung jenis 
+ 
+ 
+d. Kultur darah 
+e. Foto polos abdomen (BNO) 
+ 
+13.2.2 Kriteria Rujukan 
+Dokter di fasilitas pelayanan kesehatan tingkat pertama perlu 
+merujuk ke layanan tingkat lanjutan pada kondisi -kondisi berikut: 
+a. Ditemukan tanda-tanda urosepsis pada pasien. 
+b. Pasien tidak menunjukkan respons yang positif terhadap 
+pengobatan yang diberikan.  
+c. Terdapat kecurigaan adanya penyakit urologi yang mendasari, 
+misalnya: batu saluran kemih, striktur, atau tumor.  
+ 
+13.3 Fimosis(4A) 
+No. ICPC-2 : Y81 Phimosis  
+No. ICD-10 : N47 Phimosis 
+ 
+13.3.1 Kriteria Rujukan 
+Bila terdapat komplikasi dan penyulit untuk tindakan sirkumsisi 
+maka dirujuk ke layanan sekunder.  
+ 
+ 
+
+13.4 Parafimosis(4A) 
+No. ICPC-2 : Y81. Paraphimosis  
+No. ICD-10 : N47.2 Paraphimosis  
+13.4.1 Kriteria Rujukan 
+Bila terjadi tanda-tanda nekrotik segera rujuk ke layanan sekunder. 
+ 
+14. Kesehatan Wanita 
+14.1 Kehamilan Normal(4A) 
+No. ICPC-2 : W90 Uncomplicated labour/delivery livebirth 
+No. ICD-10 : O80.9 Single spontaneous delivery, unspecified  
+14.1.1 Pemeriksaan Penunjang 
+a. Tes kehamilan menunjukkan HCG (+) 
+b. Pemeriksaan darah: Golongan darah ABO dan Rhesus  pada 
+trimester 1, Hb dilakukan pada trimester 1 dan 3, kecuali bila 
+tampak adanya tanda-tanda anemia berat.  
+c. Pemeriksaan lain: kadar glukosa darah dan  protein urin sesuai 
+indikasi. 
+d. Pada ibu hamil dengan faktor risiko, dianjurkan untuk 
+dilakukan pemeriksaan: BTA, TORCH ( toxoplasma, rubella, 
+cytomegalo virus , herpes and others ), sifilis, malaria danHIV 
+dilakukan pada trimester 1 terutama untuk daerah endemik 
+untuk skrining faktor risiko.  
+e. USG sesuai indikasi. 
+14.1.2 Konsultasikan dan rujuk pada kunjungan trimester 1 bila 
+ditemukan keadaan di bawah ini:  
+a. hiperemesis 
+b. perdarahan per vaginam atau spotting 
+c. trauma 
+Konsultasikan dan rujuk pada kunjungan trimester 2 bila ditemukan 
+keadaan di bawah ini: 
+a. Gejala yang tidak diharapkan 
+b. Perdarahan pervaginam atau spotting 
+c. Hb selalu berada di bawah 7 gr/dl 
+d. Gejala preeklampsia, hipertensi, proteinuria 
+e. Diduga adanya fetal growth  retardation (gangguan pertumbuhan 
+janin) 
+f. Ibu tidak merasakan gerakan bayi 
+Konsultasikan dan rujuk pada kunjungan trimester 3 bila ditemukan 
+
+keadaan di bawah ini: 
+a. Sama dengan keadaan tanda bahaya pada semester 2 ditambah 
+b. Tekanan darah di atas 130 mmHg 
+c. Diduga kembar atau lebih 
+ 
+14.2 Hiperemesis Gravidarum (Mual dan Muntah Pada Kehamilan)  (3B) 
+1. No. ICPC-2 : W05 Pregnancy vomiting/nausea  
+No ICD-10 : O21.0 Mild hyperemis  gravidarum  
+14.2.1 Pemeriksaan Penunjang 
+Pemeriksaan laboratorium  
+ Darah : kenaikan relatif hemoglobin dan hematokrit. 
+ Urinalisa : warna pekat, berat jenis meningkat, pemeriksaan 
+ketonuria, dan proteinuria.  
+      14.2.2 Kriteria Rujukan 
+ Ditemukan gejala klinis dan ada gangguan kesadaran (tingkat 2 dan 
+3). 
+ Adanya komplikasi gastroesopagheal reflux disease (GERD), ruptur 
+esofagus, perdarahan saluran cerna atas dan kemungkinan defisiensi 
+vitamin terutama thiamine.  
+ Pasien telah mendapatkan tindakan awal kegawatdaruratan sebelum 
+proses rujukan. 
+ 
+14.3 Anemia Defisiensi Besi Pada Kehamilan(4A) 
+No. ICPC-2 : B80 Irondeficiency anaemia  
+No. ICD-10 : D50 Iron deficiency anaemia  
+14.3.1 Pemeriksaan Penunjang 
+a. Kadar hemoglobin 
+b. Apusan darah tepi 
+14.3.2  Kriteria Rujukan 
+a. Pemeriksaan penunjang menentukan jenis anemia yang ibu 
+derita 
+b. Anemia yang tidak membaik dengan pemberian suplementasi 
+besi selama 3 bulan 
+c. Anemia yang disertasi perdarahan kronis, agar dicari sumber 
+perdarahan dan ditangani. 
+14.4 Pre-Eklampsia(3A) 
+No. ICPC-2 : W81 Toxaemia of pregnancy  
+ No. ICD-10 : O14.9 Pre-eclampsia, unspecified  
+ 
+
+14.4.1 Kriteria Rujukan 
+a. Rujuk bila ada satu atau lebih gejala dan tanda -tanda 
+preeklampsia berat ke fasilitas pelayanan kesehatan sekunder.  
+b. Penanganan kegawatdaruratan harus di lakukan menjadi utama 
+sebelum dan selama proses rujukan hingga ke Pelayanan 
+Kesehatan sekunder. 
+ 
+14.5 Eklampsi(3B) 
+ 
+No. ICPC-2 : W81 Toxaemia  of pregnancy  
+ 
+No. ICD-10 : 015.9 Eclampsia,  unspecified  as to time period 
+ 
+14.5.1 Pemeriksaan Penunjang 
+Dari pemeriksaan urinalisa didapatkan proteinuria ≥ 2+ 
+ 
+14.5.2 Kriteria Rujukan 
+Eklampsia merupakan indikasi rujukan yang wajib di lakukan. 
+ 
+14.6 Abortus(4A,3B,3B)  
+No. ICPC-2 : W82 Abortion  spontaneous  
+No. ICD-10 :  O03.9 Unspecified  abortion,  complete, without 
+complication  
+No. ICPC-2 : W82 Abortion  spontaneous  
+No. ICD-10 : O06.4 Unspecified  abortion,  incomplete,  without 
+complication  
+14.6.1 Pemeriksaan Penunjang 
+a. Pemeriksaan USG. 
+b. Pemeriksaan tes kehamilan (BHCG): biasanya masih 
+positif sampai 7-10 hari setelah abortus.  
+c. Pemeriksaan  darah  perifer lengkap 
+ 
+ 
+14.6.2 Kriteria Rujukan 
+Abortus Insipiens, Abortus Inkomplit, perdarahan yang 
+banyak, nyeri perut, ada pembukaan serviks, demam, darah 
+cairan berbau dan kotor 
+ 
+
+ 
+14.7 Ketuban Pecah Dini (KPD)(3A) 
+No. ICPC-2 : W92 Complicated  labour/delivery  livebirth  
+No. ICD-10 : 042.9 Premature  rupture  of membrane,  unspecified  
+ 
+14.7.1 Pemeriksaan Penunjang 
+a. Pemeriksaan pH vagina (cairan ketuban) dengan kertas 
+lakmus ( Nitrazin test ) dari merah menjadi biru , sesuai 
+dengan sifat air ketuban yang alkalis  
+b. Pemeriksaan mikroskopis tampak gambaran pakis yang 
+mengering pada sekret serviko vaginal. 
+c. Dilakukan dengan meneteskan air ketuban pada gelas objek 
+dan dibiarkan mengering. Pemeriksaan mikroskopik 
+menunjukkan gambaran daun pakis.  
+d. Pemeriksaan darah rutin, leukosit> 15.000/mm3 
+ 
+ 
+14.7.2 Kriteria rujukan 
+Ibu hamil dengan keadaan ketuban pecah dini merupakan 
+kriteria rujukan ke pelayanan kesehatan sekunder.  
+ 
+14.8 Persalinan Lama(3B) 
+No. ICPC-2 : W92 Life birth 
+ W93 still birth 
+No. ICD-10 : O63.9 Long labour 
+14.8.1 Pemeriksaan 
+penunjang : 
+a. Partograf 
+b. Doppler 
+c. Urin 
+d. Darah tepi lengkap 
+ 
+14.8.2 Kriteria rujukan 
+Apabila tidak dapat ditangani di fasilitas pelayanan tingkat 
+pertama atau apabila level kompetensi SKDI dengan kriteria 
+merujuk (<3B) Prognosis 
+
+Prognosis untuk ad vitam  adalah dubia ad bonam , 
+namun ad fungsionam dan sanationam adalah dubia ad 
+malam. 
+ 
+14.9 Perdarahan Post Partum / Pendarahan Pascasalin (3b)  
+ICPC : W17 Post partum bleeding  
+ICD-10 : 072.1 Other  Immediate  Postpartum  haemorrhage  
+ 
+14.9.1 Pemeriksaan Penunjang 
+a. Pemeriksaan darah rutin: terutama untuk menilai kadar Hb 
+< 8 gr%. 
+b. Pemeriksaan golongan darah. 
+c. Pemeriksaan waktu perdarahan dan waktu pembekuan 
+darah (untuk menyingkirkan penyebab gangguan 
+pembekuan darah). 
+ 
+14.9.2 Kriteria Rujukan 
+a. Pada kasus perdarahan pervaginam > 500 ml setelah persalinan 
+berpotensi mengakibatkan syok dan merupakan indikasi rujukan. 
+b. Penanganan kegawatdaruratan sebelum merujuk dan 
+mempertahankan ibu dalam keadaan stabil selama proses rujukan 
+merupakan hal penting d iperhatikan. 
+ 
+14.10 Ruptur Perineum Tingkat 1-2 (4A) 
+No. ICPC-2 : W92 Complicated  labour/delivery  livebirth  
+No. ICD-10 : O70.0 First degree perineal  laceration  during  delivery 
+ 
+14.10.1 Kriteria Rujukan 
+Kriteria tindakan pada Fasilitas Pelayanan tingkat pertama 
+hanya untuk  Luka Perineum Tingkat 1 dan 2. Untuk luka 
+perineum tingkat 3 dan 4 dirujuk ke fasilitas pelayanan 
+kesehatan sekunder. 
+ 
+14.11 Mastitis (4A) 
+ 
+No. ICPC-2 : X21 Breast symptom/complaint female  other 
+ 
+No. ICD-10 : N61 Inflammatory  disorders  of breast 
+14.11.1 Kriteria Rujukan 
+
+Jika terjadi komplikasi abses mammae dan sepsis. 
+14.12 Inverted Nipple (4A) 
+No. ICPC-2 : W.95 Breast disorder  in pregnancy  other 
+X.20 Nipple  symptom/complaint  female 
+No. ICD-10 : O92.02 Retracted  nipple associated  with the 
+puerperium  
+O92.03 Retracted  nipple  associated  with lactation  
+14.12.1 Pemeriksaan Penunjang 
+ Tidak diperlukan pemeriksaan penunjang dalam
+ penegakan diagnosis 
+14.13 Cracked Nipple (4A) 
+No. ICPC-2   : W.95 Breast disorder  in pregnancy  other 
+X.20 Nipple  symptom/complaint  female 
+No. ICD-10   : O9212 Cracked  nipple associated  with the puerperium  
+O9213 Cracked  nipple  associated  with lactation  
+14.13.1 Pemeriksaan Penunjang 
+ Tidak diperlukan pemeriksaan penunjang dalam
+ penegakan diagnosis. 
+ 
+14.13.2 Kriteria Rujukan 
+Rujukan diberikan jika terjadi kondisi yang mengakibatkan 
+abses payudara 
+15 Penyakit Kelamin 
+15.1 Fluor Albus / Vaginal Discharge Non Gonore (4A)  
+ No. ICPC-2 : X14 vaginal discharge  
+X71 gonore pada wanita 
+X72 urogenital candidiasis pada wanita 
+X73 trikomoniasis urogenital pada wanita 
+X92 klamidia genital pada wanita  
+No. ICD-10   : N98.9 
+ 
+15.1.1 Pemeriksaan Penunjang 
+Swab vagina atas (high vaginal swab ) tidak terlalu berarti untuk 
+diperiksa, kecuali pada keadaan keraguan menegakkan 
+diagnosis, gejala kambuh, pengobatan gagal, atau pada saat 
+kehamilan, postpartum, postaborsi dan postinstrumentation.  
+
+     15.1.2 Kriteria Rujukan    
+Pasien dirujuk apabila:  
+ Tidak terdapat fasilitas pemeriksaan untuk pasangan 
+ Dibutuhkan pemeriksaan kultur kuman gonore 
+ Adanya arah kegagalan pengobatan 
+15.2 Sifilis (3A) 
+No. ICPC-2 : Y70 Syphilis male 
+  X70 Syphilis female No.  
+ICD-10 : A51 Early syphilis 
+A51.0 Primary genital syphilis A52 Late syphilis 
+A53.9 Syphilis, unspecified  
+15.2.1 Pemeriksaan penunjang 
+Pemeriksaan mikroskopis untuk menemukan T. pallidum pada 
+sediaan serum dari lesi kulit. Pemeriksaan dilakukan tiga hari 
+berturut-turut jika pemeriksaan I dan II negatif. Setelah diambil 
+serum dari lesi, lesi dikompres dengan larutan garam fisiologis.  
+Pemeriksaan lain yang dapat dirujuk, yaitu: 
+a. Tes Serologik Sifilis (TSS), antara lain VDRL ( Venereal Disease  
+Research Laboratories ), TPHA ( Treponemal pallidum 
+Haemoglutination Assay ), dan tes imunofluoresens ( Fluorescent 
+Treponemal Antibody Absorption Test – FTA-Abs) 
+b. Histopatologi dan imunologi. 
+ 
+15.2.2  Kriteria Rujukan 
+Semua stadium dan klasifikasi sifilis harus dirujuk ke fasilitas 
+pelayanan kesehatan yang memiliki dokter spesialis kulit dan 
+kelamin. 
+ 
+15.3 Gonore (4A) 
+No. ICPC-2 : X71 Gonorrhoea  female, Y71 Gonorrhoea  male  
+No. ICD-10 : A54.9 Gonococcal infection, unspecified  
+15.3.1 Pemeriksaan Penunjang 
+Pemeriksaan mikroskopis sediaan langsung duh tubuh dengan 
+pewarnaan gram untuk menemukan kuman gonokokus gram 
+negarif, intra atau ekstraseluler. Pada pri a sediaan diambil dari 
+daerah fossa navikularis, dan wanita dari uretra, muara kelenjar 
+bartolin, serviks dan rektum.  
+ 
+
+15.3.2 Kriteria Rujukan 
+ Apabila tidak dapat melakukan tes laboratorium. 
+ Apabila pengobatan di atas tidak menunjukkan perbaikan dalam 
+jangka waktu 2 minggu, penderita dirujuk ke dokter spesialis karena 
+kemungkinan terdapat resistensi obat.  
+15.4 Vaginitis (4A) 
+No. ICPC-2   : X84 Vaginitis 
+No. ICD-10 : N76.0 Acute Vaginitis 
+ 
+15.4.1 Pemeriksaan Penunjang 
+ Pemeriksaan mikroskopik cairan atau sekret vagina
+ Pemeriksaan pH cairan vagina. 
+ Pemeriksaan uji whiff: Jika positif berarti mengeluarkan 
+mengeluarkan bau seperti anyir (amis) pada waktu  
+ditambahkan larutan K
+
+ 
+14.5 Vulvitis (4A) 
+No. ICPC-2 : X84 Vaginitis/Vulvitis  
+No. ICD-10 : N76.0 Acute Vaginitis  
+ 
+14.5.1 Kriteria Rujukan 
+Pasien dirujuk ke dokter spesialis kulit dan 
+kelamin jika pemberian salep kortison tidak 
+memberikan respon. 
+ 
+ 
+ 
+ 
+ 
+ 

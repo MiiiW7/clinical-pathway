@@ -1,0 +1,23 @@
+# FastAPI Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+
+# Ollama Python Client
+ollama==0.4.7
+
+# ChromaDB for vector storage
+chromadb==0.5.23
+
+# LangChain for document processing
+langchain==0.3.15
+langchain-community==0.3.15
+
+# PDF Processing
+pypdf==5.1.0
+
+# Additional dependencies for document loading
+unstructured==0.18.27
+
+# Python standard library enhancements
+python-multipart==0.0.20
